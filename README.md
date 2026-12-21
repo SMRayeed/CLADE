@@ -471,12 +471,10 @@ All settings live in [`config.sh`](config.sh) and [`config_globi.sh`](config_glo
 ## 📝 Citation
 
 ```bibtex
-@misc{rayeed2026clade,
-  title         = {{CLADE}: Category-Level Answering from Deficient Evidence in Retrieval-Augmented Language Models},
-  author        = {Rayeed, S M and Stewart, Charles V. and Ma, Yao},
-  year          = {2026},
-  eprint        = {2611.14355},
-  archivePrefix = {arXiv},
-  note          = {Poster at the NeSy-FM Workshop, AAAI 2027}
+@article{rayeed2026clade,
+  title   = {{CLADE}: Category-Level Answering from Deficient Evidence in Retrieval-Augmented Language Models},
+  author  = {Rayeed, S M and Stewart, Charles V. and Ma, Yao},
+  journal = {arXiv preprint arXiv:2611.14355},
+  year    = {2026}
 }
 ```
