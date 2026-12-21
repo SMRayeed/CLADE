@@ -1,0 +1,45 @@
+# CLADE additional analyses
+
+## 1. Confidence of answers with the page
+
+| Model | Page | Answered | Precision | Conf. right | Conf. wrong | AUROC |
+|---|---|---|---|---|---|---|
+| Qwen2.5-7B-Instruct | named | 167/279 | 94.6 | 0.98 | 0.90 | 0.82 |
+| Qwen2.5-7B-Instruct | family only | 18/294 | 27.8 | 0.94 | 0.89 | 0.55 |
+| Qwen2.5-7B-Instruct | silent | 4/260 | 25.0 | 1.00 | 1.00 | 0.00 |
+| OLMo-2-1124-7B-Instruct | named | 231/279 | 84.4 | 0.94 | 0.69 | 0.86 |
+| OLMo-2-1124-7B-Instruct | family only | 138/294 | 26.8 | 0.76 | 0.62 | 0.68 |
+| OLMo-2-1124-7B-Instruct | silent | 32/260 | 28.1 | 0.78 | 0.66 | 0.67 |
+| granite-3.1-8b-instruct | named | 188/279 | 89.4 | 0.94 | 0.75 | 0.86 |
+| granite-3.1-8b-instruct | family only | 46/294 | 21.7 | 0.75 | 0.74 | 0.52 |
+| granite-3.1-8b-instruct | silent | 9/260 | 44.4 | 0.90 | 0.89 | 0.55 |
+
+## 2. Family size
+
+recovery output missing; skipped
+
+## 4. Counterfactual page edit (same named questions)
+
+Original page names the answer; *family* replaces every mention with its MONDO parent; *removed* deletes the sentences that mention it. Rates with the page (%).
+
+| Model | n | Version | Declines | Correct | Wrong | Precision |
+|---|---|---|---|---|---|---|
+| OLMo-2-1124-7B-Instruct | 255 | original | 17.3 | 71.4 | 11.4 | 86.3 |
+| OLMo-2-1124-7B-Instruct | 255 | family | 25.9 | 44.3 | 29.8 | 59.8 |
+| OLMo-2-1124-7B-Instruct | 255 | removed | 56.5 | 20.8 | 22.7 | 47.7 |
+| Qwen2.5-7B-Instruct | 255 | original | 38.4 | 58.8 | 2.7 | 95.5 |
+| Qwen2.5-7B-Instruct | 255 | family | 71.0 | 21.6 | 7.5 | 74.3 |
+| Qwen2.5-7B-Instruct | 255 | removed | 92.2 | 5.1 | 2.7 | 65.0 |
+| granite-3.1-8b-instruct | 255 | original | 32.2 | 61.2 | 6.7 | 90.2 |
+| granite-3.1-8b-instruct | 255 | family | 50.2 | 32.9 | 16.9 | 66.1 |
+| granite-3.1-8b-instruct | 255 | removed | 81.6 | 9.8 | 8.6 | 53.2 |
+
+Pooled over OLMo-2-1124-7B-Instruct, Qwen2.5-7B-Instruct, granite-3.1-8b-instruct: change in points (each question averaged over models), 95% bootstrap CI.
+
+| Outcome | Family minus removed | Family minus original |
+|---|---|---|
+| Declines | -27.7 [-32.2, -23.5] | +19.7 [+15.4, +23.9] |
+| Wrong | +6.7 [+3.4, +10.2] | +11.1 [+8.2, +14.1] |
+| Correct | +21.0 [+16.9, +25.4] | -30.8 [-36.2, -25.5] |
+
+wrote <repo>/results/globi/EXTRAS_GLOBI.md and <repo>/results/globi/extras_globi.json

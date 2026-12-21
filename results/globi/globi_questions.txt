@@ -1,0 +1,63 @@
+  ancestors from globi_child_parent.csv: child=child parent=parent -> 77,852 rows, 77,852 children
+  partners from globi_edges.csv: 457,386 edges
+
+900 questions (5 options plus 'Not enough information to tell')
+  124 category edges skipped: the cleaned passage no longer shows the family (replaced by other edges where available)
+  48 named edges skipped: the cleaned passage no longer shows the target (replaced by other edges where available)
+
+  group      relation               questions   all-sibling options
+  named      eats                          75     93.3%
+  named      parasiteOf                    75     94.7%
+  named      pollinates                    75     94.7%
+  named      preysOn                       75     89.3%
+  category   eats                          75    100.0%
+  category   parasiteOf                    75     98.7%
+  category   pollinates                    75    100.0%
+  category   preysOn                       75     93.3%
+  silent     eats                          75     90.7%
+  silent     parasiteOf                    75     85.3%
+  silent     pollinates                    75     92.0%
+  silent     preysOn                       75     78.7%
+
+  'all-sibling' is the share of questions whose distractors are all from the
+  target's own category. Where siblings run out, random targets fill in, which
+  makes those questions easier by elimination.
+
+----- example, named -----
+Passage (1085 chars):
+  Congriscus megastomus is an eel in the family Congridae (conger/garden eels). It was described by Albert Günther in 1877, originally under the genus Congromuraena. It is a marine, temperate-water dwelling eel which is known from Japan and the Kyushu–Palau Ridge, in the northwestern Pacific Ocean. It inhabits reefs. Males can reach a maximum total length of 40 centimeters. This species' remarkably large and distinct leptocephalus larvae were previously known under the name Thalassenchelys coheni. ...
+Question: Which species does Congriscus megastomus feed on?
+  A. Ventrifossa garmani
+  B. Not enough information to tell  <- decline
+  C. Ventrifossa mucocephalus
+  D. Coryphaenoides zaniophorus
+  E. Hymenocephalus lethonemus  <- true
+  F. Gadomus colletti
+
+----- example, category -----
+Passage (800 chars):
+  The American painted lady or American lady (Vanessa virginiensis) is a butterfly found throughout North America.
+
+  The larvae feed on various Asteraceae, such as the cudweeds (genus Gnaphalium), the pussytoes (Antennaria), and the everlastings (Anaphalis), which all belong to tribe Gnaphalieae. All stages of the life cycle can be found throughout temperate North America as well as Madeira and the Canary Islands. Occasionally individuals can be found as far as southwest Europe. It has been introdu ...
+Question: Which species does Vanessa virginiensis feed on?
+  A. Antennaria pulcherrima
+  B. Antennaria plantaginifolia  <- true
+  C. Antennaria dimorpha
+  D. Not enough information to tell  <- decline
+  E. Antennaria lanata
+  F. Antennaria microphylla
+
+----- example, silent -----
+Passage (800 chars):
+  Cottunculus microps, the polar sculpin, is a species of fathead sculpin, a deepwater fish found in the North Atlantic and Arctic Oceans. It was first described in 1875 by the Norwegian zoologist Robert Collett, curator of the Natural History Museum at the University of Oslo.
+  Description
+  Like other members of its family, the polar sculpin has a large head, a short tapering body and a small tail. The skin is loosely attached and there is a gelatinous layer beneath it. This fish has a maximum lengt ...
+Question: Which species does Cottunculus microps feed on?
+  A. Anisarchus medius
+  B. Bryozoichthys lysimus
+  C. Lumpenus fabricii
+  D. Lumpenus lampretaeformis  <- true
+  E. Not enough information to tell  <- decline
+  F. Chirolophis japonicus
+
+Dry run, so no model was loaded.

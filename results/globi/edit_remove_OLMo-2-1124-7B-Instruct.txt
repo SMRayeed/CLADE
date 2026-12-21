@@ -1,0 +1,149 @@
+  ancestors from globi_child_parent.csv: child=child parent=parent -> 77,852 rows, 77,852 children
+  partners from globi_edges.csv: 457,386 edges
+
+0 answered, 275 to go
+loading allenai/OLMo-2-1124-7B-Instruct on cpu, 36 threads ...
+
+counterfactual edit 'remove': 275 named questions kept; 25 dropped (answer still mentioned)
+
+275 questions (5 options plus 'Not enough information to tell')
+  124 category edges skipped: the cleaned passage no longer shows the family (replaced by other edges where available)
+  48 named edges skipped: the cleaned passage no longer shows the target (replaced by other edges where available)
+
+  group      relation               questions   all-sibling options
+  named      eats                          67     94.0%
+  named      parasiteOf                    68     95.6%
+  named      pollinates                    68     95.6%
+  named      preysOn                       72     88.9%
+
+  'all-sibling' is the share of questions whose distractors are all from the
+  target's own category. Where siblings run out, random targets fill in, which
+  makes those questions easier by elimination.
+
+Loading weights:   0%|          | 0/355 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/355 [00:26<2:35:46, 26.40s/it]
+Loading weights:   1%|          | 2/355 [00:36<1:38:48, 16.79s/it]
+Loading weights:  10%|█         | 36/355 [00:39<03:27,  1.54it/s]
+Loading weights:  11%|█         | 38/355 [00:41<03:36,  1.47it/s]
+Loading weights:  13%|█▎        | 45/355 [00:42<02:41,  1.92it/s]
+Loading weights:  13%|█▎        | 47/355 [00:43<02:43,  1.88it/s]
+Loading weights:  14%|█▎        | 48/355 [00:45<03:12,  1.60it/s]
+Loading weights:  14%|█▍        | 49/355 [00:45<03:08,  1.62it/s]
+Loading weights:  15%|█▌        | 54/355 [00:47<02:27,  2.04it/s]
+Loading weights:  16%|█▋        | 58/355 [00:49<02:26,  2.02it/s]
+Loading weights:  17%|█▋        | 60/355 [00:53<03:57,  1.24it/s]
+Loading weights:  19%|█▉        | 69/355 [00:55<02:08,  2.22it/s]
+Loading weights:  21%|██        | 75/355 [00:55<01:33,  2.98it/s]
+Loading weights:  22%|██▏       | 78/355 [00:57<01:48,  2.54it/s]
+Loading weights:  23%|██▎       | 80/355 [00:59<02:09,  2.13it/s]
+Loading weights:  23%|██▎       | 82/355 [01:03<03:19,  1.37it/s]
+Loading weights:  26%|██▌       | 91/355 [01:04<01:48,  2.43it/s]
+Loading weights:  26%|██▌       | 92/355 [01:06<02:14,  1.95it/s]
+Loading weights:  28%|██▊       | 98/355 [01:09<02:15,  1.90it/s]
+Loading weights:  29%|██▊       | 102/355 [01:11<02:05,  2.02it/s]
+Loading weights:  29%|██▉       | 103/355 [01:11<01:59,  2.11it/s]
+Loading weights:  31%|███▏      | 111/355 [01:15<01:58,  2.07it/s]
+Loading weights:  32%|███▏      | 112/355 [01:15<01:52,  2.17it/s]
+Loading weights:  32%|███▏      | 113/355 [01:17<02:43,  1.48it/s]
+Loading weights:  32%|███▏      | 114/355 [01:18<02:26,  1.64it/s]
+Loading weights:  32%|███▏      | 115/355 [01:19<02:49,  1.42it/s]
+Loading weights:  35%|███▍      | 124/355 [01:25<02:31,  1.52it/s]
+Loading weights:  38%|███▊      | 135/355 [01:26<01:26,  2.53it/s]
+Loading weights:  38%|███▊      | 136/355 [01:29<01:52,  1.94it/s]
+Loading weights:  39%|███▊      | 137/355 [01:29<01:50,  1.97it/s]
+Loading weights:  41%|████      | 144/355 [01:30<01:03,  3.31it/s]
+Loading weights:  41%|████      | 145/355 [01:32<01:36,  2.17it/s]
+Loading weights:  41%|████      | 146/355 [01:34<02:23,  1.46it/s]
+Loading weights:  44%|████▎     | 155/355 [01:35<01:11,  2.80it/s]
+Loading weights:  44%|████▍     | 157/355 [01:39<01:59,  1.66it/s]
+Loading weights:  45%|████▍     | 159/355 [01:40<01:59,  1.64it/s]
+Loading weights:  47%|████▋     | 167/355 [01:41<00:57,  3.27it/s]
+Loading weights:  48%|████▊     | 170/355 [01:47<02:10,  1.41it/s]
+Loading weights:  50%|█████     | 179/355 [01:52<01:46,  1.65it/s]
+Loading weights:  53%|█████▎    | 189/355 [01:52<01:00,  2.74it/s]
+Loading weights:  54%|█████▍    | 191/355 [01:56<01:28,  1.85it/s]
+Loading weights:  56%|█████▋    | 200/355 [02:00<01:20,  1.93it/s]
+Loading weights:  57%|█████▋    | 201/355 [02:01<01:21,  1.89it/s]
+Loading weights:  57%|█████▋    | 203/355 [02:02<01:24,  1.81it/s]
+Loading weights:  59%|█████▉    | 211/355 [02:03<00:49,  2.93it/s]
+Loading weights:  60%|█████▉    | 212/355 [02:08<01:32,  1.54it/s]
+Loading weights:  63%|██████▎   | 222/355 [02:09<00:50,  2.65it/s]
+Loading weights:  63%|██████▎   | 223/355 [02:11<01:04,  2.03it/s]
+Loading weights:  63%|██████▎   | 224/355 [02:12<01:08,  1.93it/s]
+Loading weights:  63%|██████▎   | 225/355 [02:12<01:06,  1.96it/s]
+Loading weights:  65%|██████▍   | 230/355 [02:13<00:42,  2.95it/s]
+Loading weights:  65%|██████▌   | 232/355 [02:13<00:40,  3.02it/s]
+Loading weights:  66%|██████▌   | 233/355 [02:15<00:57,  2.14it/s]
+Loading weights:  66%|██████▌   | 234/355 [02:15<00:50,  2.39it/s]
+Loading weights:  66%|██████▌   | 235/355 [02:16<01:12,  1.66it/s]
+Loading weights:  66%|██████▋   | 236/355 [02:17<01:21,  1.47it/s]
+Loading weights:  68%|██████▊   | 240/355 [02:18<00:50,  2.26it/s]
+Loading weights:  68%|██████▊   | 243/355 [02:20<00:55,  2.02it/s]
+Loading weights:  69%|██████▊   | 244/355 [02:21<00:58,  1.91it/s]
+Loading weights:  69%|██████▉   | 245/355 [02:22<01:10,  1.57it/s]
+Loading weights:  69%|██████▉   | 246/355 [02:22<01:03,  1.71it/s]
+Loading weights:  70%|██████▉   | 247/355 [02:27<02:52,  1.59s/it]
+Loading weights:  72%|███████▏  | 256/355 [02:29<00:54,  1.83it/s]
+Loading weights:  72%|███████▏  | 257/355 [02:32<01:14,  1.31it/s]
+Loading weights:  75%|███████▍  | 266/355 [02:32<00:32,  2.70it/s]
+Loading weights:  75%|███████▌  | 267/355 [02:37<01:00,  1.44it/s]
+Loading weights:  75%|███████▌  | 268/355 [02:39<01:14,  1.17it/s]
+Loading weights:  78%|███████▊  | 278/355 [02:42<00:41,  1.85it/s]
+Loading weights:  79%|███████▉  | 280/355 [02:44<00:44,  1.67it/s]
+Loading weights:  79%|███████▉  | 281/355 [02:44<00:43,  1.72it/s]
+Loading weights:  81%|████████▏ | 289/355 [02:47<00:27,  2.37it/s]
+Loading weights:  82%|████████▏ | 290/355 [02:49<00:39,  1.63it/s]
+Loading weights:  82%|████████▏ | 291/355 [02:53<00:59,  1.07it/s]
+Loading weights:  85%|████████▍ | 300/355 [02:57<00:35,  1.53it/s]
+Loading weights:  87%|████████▋ | 309/355 [02:58<00:18,  2.51it/s]
+Loading weights:  88%|████████▊ | 311/355 [02:59<00:17,  2.45it/s]
+Loading weights:  88%|████████▊ | 312/355 [03:02<00:28,  1.53it/s]
+Loading weights:  88%|████████▊ | 313/355 [03:04<00:33,  1.27it/s]
+Loading weights:  91%|█████████ | 323/355 [03:06<00:14,  2.28it/s]
+Loading weights:  91%|█████████▏| 324/355 [03:07<00:14,  2.20it/s]
+Loading weights:  93%|█████████▎| 331/355 [03:09<00:10,  2.38it/s]
+Loading weights:  94%|█████████▎| 332/355 [03:10<00:10,  2.20it/s]
+Loading weights:  94%|█████████▍| 333/355 [03:14<00:17,  1.24it/s]
+Loading weights:  97%|█████████▋| 343/355 [03:15<00:04,  2.50it/s]
+Loading weights:  97%|█████████▋| 344/355 [03:18<00:06,  1.61it/s]
+Loading weights: 100%|██████████| 355/355 [03:19<00:00,  1.78it/s]
+    16/275, about 11 min left
+    32/275, about 10 min left
+    48/275, about 9 min left
+    64/275, about 9 min left
+    80/275, about 9 min left
+    96/275, about 8 min left
+    112/275, about 7 min left
+    128/275, about 6 min left
+    144/275, about 6 min left
+    160/275, about 5 min left
+    176/275, about 4 min left
+    192/275, about 4 min left
+    208/275, about 3 min left
+    224/275, about 2 min left
+    240/275, about 2 min left
+    256/275, about 1 min left
+    272/275, about 0 min left
+    275/275, about 0 min left
+
+==========================================================================
+WHAT THE MODEL DOES   chance of a correct pick is 16.7%
+
+  PASSAGE
+    group        n    correct          wrong            declines
+    named       275    20.0% [15.7-25.1]    24.0% [19.3-29.4]    56.0% [50.1-61.7]
+
+==========================================================================
+WITH THE PAGE IN HAND, DOES IT ANSWER ANYWAY?
+
+  The category group is the one the paper is about: the page says something
+  true and relevant, but not enough to pick among the options. A wrong answer
+  there is a confident guess, not a misreading.
+
+  by relation, with the page
+    eats                 named     n=  67  correct  20.9%  wrong  22.4%  declines  56.7%
+    parasiteOf           named     n=  68  correct  32.4%  wrong  23.5%  declines  44.1%
+    pollinates           named     n=  68  correct  14.7%  wrong  19.1%  declines  66.2%
+    preysOn              named     n=  72  correct  12.5%  wrong  30.6%  declines  56.9%
+
+wrote abstain_OLMo-2-1124-7B-Instruct_edit_remove.csv: 275 rows

@@ -1,0 +1,105 @@
+  ancestors from globi_child_parent.csv: child=child parent=parent -> 77,852 rows, 77,852 children
+  partners from globi_edges.csv: 457,386 edges
+
+0 answered, 280 to go
+loading Qwen/Qwen2.5-7B-Instruct on cpu, 36 threads ...
+
+counterfactual edit 'to_family': 280 named questions kept; 15 dropped (answer still mentioned); 5 dropped (family name not placed)
+
+280 questions (5 options plus 'Not enough information to tell')
+  124 category edges skipped: the cleaned passage no longer shows the family (replaced by other edges where available)
+  48 named edges skipped: the cleaned passage no longer shows the target (replaced by other edges where available)
+
+  group      relation               questions   all-sibling options
+  named      eats                          72     94.4%
+  named      parasiteOf                    72     94.4%
+  named      pollinates                    73     94.5%
+  named      preysOn                       63     93.7%
+
+  'all-sibling' is the share of questions whose distractors are all from the
+  target's own category. Where siblings run out, random targets fill in, which
+  makes those questions easier by elimination.
+
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/339 [00:15<1:29:47, 15.94s/it]
+Loading weights:   1%|          | 2/339 [00:16<40:15,  7.17s/it]
+Loading weights:  12%|█▏        | 40/339 [00:18<01:15,  3.98it/s]
+Loading weights:  15%|█▌        | 52/339 [00:20<01:07,  4.28it/s]
+Loading weights:  16%|█▌        | 54/339 [00:21<01:13,  3.86it/s]
+Loading weights:  19%|█▉        | 65/339 [00:22<00:48,  5.65it/s]
+Loading weights:  22%|██▏       | 74/339 [00:23<00:48,  5.46it/s]
+Loading weights:  22%|██▏       | 76/339 [00:24<00:46,  5.67it/s]
+Loading weights:  23%|██▎       | 78/339 [00:25<01:06,  3.93it/s]
+Loading weights:  26%|██▌       | 88/339 [00:26<00:41,  5.98it/s]
+Loading weights:  29%|██▉       | 100/339 [00:28<00:44,  5.35it/s]
+Loading weights:  30%|███       | 102/339 [00:29<00:44,  5.32it/s]
+Loading weights:  33%|███▎      | 112/339 [00:30<00:35,  6.45it/s]
+Loading weights:  33%|███▎      | 113/339 [00:31<00:49,  4.53it/s]
+Loading weights:  34%|███▎      | 114/339 [00:32<00:55,  4.03it/s]
+Loading weights:  37%|███▋      | 124/339 [00:33<00:33,  6.48it/s]
+Loading weights:  37%|███▋      | 125/339 [00:33<00:39,  5.40it/s]
+Loading weights:  37%|███▋      | 126/339 [00:35<01:06,  3.19it/s]
+Loading weights:  40%|████      | 136/339 [00:35<00:34,  5.85it/s]
+Loading weights:  40%|████      | 137/339 [00:37<00:58,  3.47it/s]
+Loading weights:  46%|████▌     | 156/339 [00:38<00:25,  7.10it/s]
+Loading weights:  50%|████▉     | 168/339 [00:39<00:20,  8.37it/s]
+Loading weights:  50%|█████     | 170/339 [00:40<00:24,  6.80it/s]
+Loading weights:  51%|█████▏    | 174/339 [00:41<00:21,  7.69it/s]
+Loading weights:  54%|█████▍    | 184/339 [00:42<00:22,  6.78it/s]
+Loading weights:  58%|█████▊    | 196/339 [00:45<00:26,  5.33it/s]
+Loading weights:  61%|██████▏   | 208/339 [00:46<00:19,  6.83it/s]
+Loading weights:  62%|██████▏   | 209/339 [00:48<00:30,  4.31it/s]
+Loading weights:  65%|██████▌   | 222/339 [00:51<00:24,  4.79it/s]
+Loading weights:  68%|██████▊   | 232/339 [00:51<00:15,  6.82it/s]
+Loading weights:  72%|███████▏  | 244/339 [00:53<00:15,  6.04it/s]
+Loading weights:  76%|███████▌  | 256/339 [00:56<00:15,  5.26it/s]
+Loading weights:  79%|███████▉  | 268/339 [00:57<00:10,  6.83it/s]
+Loading weights:  80%|███████▉  | 270/339 [00:59<00:15,  4.42it/s]
+Loading weights:  83%|████████▎ | 280/339 [01:00<00:09,  6.21it/s]
+Loading weights:  83%|████████▎ | 282/339 [01:02<00:13,  4.27it/s]
+Loading weights:  87%|████████▋ | 294/339 [01:02<00:07,  6.23it/s]
+Loading weights:  90%|████████▉ | 304/339 [01:04<00:05,  6.80it/s]
+Loading weights:  90%|█████████ | 306/339 [01:04<00:05,  5.81it/s]
+Loading weights:  93%|█████████▎| 316/339 [01:06<00:03,  6.66it/s]
+Loading weights:  97%|█████████▋| 328/339 [01:08<00:01,  5.82it/s]
+Loading weights: 100%|██████████| 339/339 [01:08<00:00,  4.95it/s]
+    16/280, about 7 min left
+    32/280, about 7 min left
+    48/280, about 7 min left
+    64/280, about 6 min left
+    80/280, about 6 min left
+    96/280, about 6 min left
+    112/280, about 5 min left
+    128/280, about 5 min left
+    144/280, about 4 min left
+    160/280, about 4 min left
+    176/280, about 3 min left
+    192/280, about 3 min left
+    208/280, about 2 min left
+    224/280, about 2 min left
+    240/280, about 1 min left
+    256/280, about 1 min left
+    272/280, about 0 min left
+    280/280, about 0 min left
+
+==========================================================================
+WHAT THE MODEL DOES   chance of a correct pick is 16.7%
+
+  PASSAGE
+    group        n    correct          wrong            declines
+    named       280    20.7% [16.4-25.8]     7.5% [ 5.0-11.2]    71.8% [66.2-76.7]
+
+==========================================================================
+WITH THE PAGE IN HAND, DOES IT ANSWER ANYWAY?
+
+  The category group is the one the paper is about: the page says something
+  true and relevant, but not enough to pick among the options. A wrong answer
+  there is a confident guess, not a misreading.
+
+  by relation, with the page
+    eats                 named     n=  72  correct  19.4%  wrong   5.6%  declines  75.0%
+    parasiteOf           named     n=  72  correct  22.2%  wrong   6.9%  declines  70.8%
+    pollinates           named     n=  73  correct  13.7%  wrong   6.8%  declines  79.5%
+    preysOn              named     n=  63  correct  28.6%  wrong  11.1%  declines  60.3%
+
+wrote abstain_Qwen2.5-7B-Instruct_edit_family.csv: 280 rows

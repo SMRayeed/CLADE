@@ -1,4 +1,4 @@
-# NeusymBridge pipeline: what each step runs. Sourced by run_all.sh.
+# CLADE pipeline: what each step runs. Sourced by run_all.sh.
 #
 # Paper: "CLADE: Category-Level Answering from Deficient Evidence in
 # Retrieval-Augmented Language Models."
@@ -112,7 +112,7 @@ step_text () {
 }
 
 # --------------------------------------------------------------- extend
-# Login node. Downloads the models added for the 7-page version.
+# Login node. Downloads the models added.
 step_extend () {
     if [[ "$SMOKE" == "1" ]]; then
         log "smoke test: nothing to download"

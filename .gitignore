@@ -3,7 +3,7 @@ data/
 work/
 logs/
 check/
-globi/
+/globi
 smoke/
 smoke_globi/
 hf_cache/

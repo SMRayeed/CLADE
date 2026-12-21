@@ -1,0 +1,62 @@
+  ancestors from globi_child_parent.csv: child=child parent=parent -> 77,852 rows, 77,852 children
+  partners from globi_edges.csv: 457,386 edges
+
+0 answered, 280 to go
+loading ibm-granite/granite-3.1-8b-instruct on cpu, 36 threads ...
+
+counterfactual edit 'to_family': 280 named questions kept; 15 dropped (answer still mentioned); 5 dropped (family name not placed)
+
+280 questions (5 options plus 'Not enough information to tell')
+  124 category edges skipped: the cleaned passage no longer shows the family (replaced by other edges where available)
+  48 named edges skipped: the cleaned passage no longer shows the target (replaced by other edges where available)
+
+  group      relation               questions   all-sibling options
+  named      eats                          72     94.4%
+  named      parasiteOf                    72     94.4%
+  named      pollinates                    73     94.5%
+  named      preysOn                       63     93.7%
+
+  'all-sibling' is the share of questions whose distractors are all from the
+  target's own category. Where siblings run out, random targets fill in, which
+  makes those questions easier by elimination.
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   0%|          | 1/362 [00:07<45:44,  7.60s/it]Loading weights:   4%|▎         | 13/362 [00:08<02:59,  1.95it/s]Loading weights:   5%|▍         | 18/362 [00:10<02:34,  2.23it/s]Loading weights:   6%|▌         | 21/362 [00:11<02:32,  2.23it/s]Loading weights:   6%|▋         | 23/362 [00:12<02:15,  2.50it/s]Loading weights:   7%|▋         | 27/362 [00:13<02:08,  2.61it/s]Loading weights:   8%|▊         | 30/362 [00:17<03:27,  1.60it/s]Loading weights:  11%|█         | 39/362 [00:19<02:04,  2.59it/s]Loading weights:  13%|█▎        | 46/362 [00:20<01:42,  3.08it/s]Loading weights:  13%|█▎        | 48/362 [00:21<01:57,  2.67it/s]Loading weights:  14%|█▎        | 49/362 [00:22<01:50,  2.82it/s]Loading weights:  14%|█▍        | 50/362 [00:23<02:30,  2.07it/s]Loading weights:  16%|█▌        | 57/362 [00:24<01:39,  3.07it/s]Loading weights:  16%|█▌        | 58/362 [00:25<01:32,  3.28it/s]Loading weights:  18%|█▊        | 66/362 [00:28<01:50,  2.68it/s]Loading weights:  19%|█▊        | 67/362 [00:30<02:19,  2.12it/s]Loading weights:  21%|██        | 75/362 [00:30<01:20,  3.56it/s]Loading weights:  22%|██▏       | 81/362 [00:33<01:39,  2.82it/s]Loading weights:  23%|██▎       | 84/362 [00:34<01:33,  2.96it/s]Loading weights:  26%|██▌       | 93/362 [00:38<01:37,  2.75it/s]Loading weights:  28%|██▊       | 100/362 [00:39<01:23,  3.12it/s]Loading weights:  28%|██▊       | 102/362 [00:40<01:31,  2.84it/s]Loading weights:  28%|██▊       | 103/362 [00:44<02:29,  1.74it/s]Loading weights:  31%|███       | 111/362 [00:44<01:26,  2.89it/s]Loading weights:  31%|███       | 112/362 [00:44<01:23,  2.98it/s]Loading weights:  32%|███▏      | 117/362 [00:47<01:39,  2.46it/s]Loading weights:  33%|███▎      | 120/362 [00:48<01:25,  2.84it/s]Loading weights:  34%|███▎      | 122/362 [00:50<01:54,  2.09it/s]Loading weights:  36%|███▌      | 129/362 [00:51<01:18,  2.95it/s]Loading weights:  36%|███▌      | 131/362 [00:52<01:30,  2.56it/s]Loading weights:  37%|███▋      | 135/362 [00:54<01:21,  2.79it/s]Loading weights:  38%|███▊      | 138/362 [00:55<01:19,  2.83it/s]Loading weights:  40%|███▉      | 144/362 [00:57<01:18,  2.78it/s]Loading weights:  41%|████      | 147/362 [00:58<01:23,  2.58it/s]Loading weights:  42%|████▏     | 153/362 [01:01<01:28,  2.37it/s]Loading weights:  43%|████▎     | 156/362 [01:01<01:13,  2.79it/s]Loading weights:  44%|████▎     | 158/362 [01:03<01:30,  2.24it/s]Loading weights:  46%|████▌     | 165/362 [01:05<01:12,  2.73it/s]Loading weights:  46%|████▌     | 166/362 [01:07<01:33,  2.11it/s]Loading weights:  48%|████▊     | 174/362 [01:08<00:56,  3.33it/s]Loading weights:  48%|████▊     | 175/362 [01:08<00:53,  3.49it/s]Loading weights:  50%|████▉     | 180/362 [01:09<00:42,  4.26it/s]Loading weights:  51%|█████     | 183/362 [01:11<01:08,  2.62it/s]Loading weights:  51%|█████     | 185/362 [01:11<00:58,  3.02it/s]Loading weights:  52%|█████▏    | 190/362 [01:14<01:09,  2.46it/s]Loading weights:  53%|█████▎    | 192/362 [01:14<01:03,  2.66it/s]Loading weights:  53%|█████▎    | 193/362 [01:17<01:49,  1.55it/s]Loading weights:  56%|█████▌    | 201/362 [01:18<00:55,  2.92it/s]Loading weights:  56%|█████▌    | 202/362 [01:18<00:53,  3.01it/s]Loading weights:  57%|█████▋    | 207/362 [01:20<00:50,  3.08it/s]Loading weights:  58%|█████▊    | 210/362 [01:22<00:59,  2.56it/s]Loading weights:  59%|█████▊    | 212/362 [01:22<00:51,  2.89it/s]Loading weights:  60%|█████▉    | 217/362 [01:23<00:43,  3.31it/s]Loading weights:  60%|██████    | 219/362 [01:24<00:49,  2.87it/s]Loading weights:  62%|██████▏   | 225/362 [01:26<00:44,  3.09it/s]Loading weights:  63%|██████▎   | 228/362 [01:28<00:51,  2.60it/s]Loading weights:  65%|██████▍   | 234/362 [01:31<00:55,  2.30it/s]Loading weights:  65%|██████▌   | 237/362 [01:31<00:49,  2.55it/s]Loading weights:  67%|██████▋   | 242/362 [01:33<00:42,  2.82it/s]Loading weights:  67%|██████▋   | 244/362 [01:34<00:48,  2.42it/s]Loading weights:  68%|██████▊   | 246/362 [01:35<00:47,  2.45it/s]Loading weights:  70%|██████▉   | 253/362 [01:37<00:39,  2.77it/s]Loading weights:  70%|███████   | 255/362 [01:37<00:33,  3.22it/s]Loading weights:  71%|███████   | 256/362 [01:38<00:35,  3.03it/s]Loading weights:  72%|███████▏  | 260/362 [01:38<00:23,  4.40it/s]Loading weights:  73%|███████▎  | 264/362 [01:41<00:42,  2.31it/s]Loading weights:  73%|███████▎  | 266/362 [01:42<00:38,  2.48it/s]Loading weights:  75%|███████▌  | 273/362 [01:43<00:26,  3.40it/s]Loading weights:  76%|███████▌  | 274/362 [01:44<00:28,  3.09it/s]Loading weights:  77%|███████▋  | 280/362 [01:45<00:23,  3.49it/s]Loading weights:  78%|███████▊  | 282/362 [01:47<00:28,  2.78it/s]Loading weights:  78%|███████▊  | 284/362 [01:47<00:27,  2.79it/s]Loading weights:  80%|████████  | 291/362 [01:50<00:25,  2.80it/s]Loading weights:  81%|████████  | 293/362 [01:52<00:31,  2.16it/s]Loading weights:  82%|████████▏ | 297/362 [01:53<00:24,  2.63it/s]Loading weights:  83%|████████▎ | 301/362 [01:53<00:18,  3.29it/s]Loading weights:  83%|████████▎ | 302/362 [01:54<00:21,  2.83it/s]Loading weights:  85%|████████▍ | 306/362 [01:54<00:13,  4.01it/s]Loading weights:  85%|████████▌ | 309/362 [01:56<00:18,  2.88it/s]Loading weights:  86%|████████▌ | 310/362 [01:57<00:18,  2.79it/s]Loading weights:  86%|████████▌ | 311/362 [01:57<00:17,  2.91it/s]Loading weights:  88%|████████▊ | 318/362 [02:00<00:17,  2.59it/s]Loading weights:  88%|████████▊ | 319/362 [02:00<00:16,  2.65it/s]Loading weights:  88%|████████▊ | 320/362 [02:01<00:20,  2.01it/s]Loading weights:  90%|████████▉ | 325/362 [02:02<00:10,  3.56it/s]Loading weights:  90%|█████████ | 327/362 [02:03<00:12,  2.89it/s]Loading weights:  93%|█████████▎| 336/362 [02:07<00:11,  2.30it/s]Loading weights:  95%|█████████▌| 345/362 [02:09<00:05,  2.94it/s]Loading weights:  97%|█████████▋| 351/362 [02:12<00:04,  2.58it/s]Loading weights:  98%|█████████▊| 354/362 [02:13<00:02,  2.87it/s]Loading weights: 100%|██████████| 362/362 [02:13<00:00,  2.72it/s]
+    16/280, about 12 min left
+    32/280, about 12 min left
+    48/280, about 12 min left
+    64/280, about 11 min left
+    80/280, about 11 min left
+    96/280, about 10 min left
+    112/280, about 9 min left
+    128/280, about 8 min left
+    144/280, about 7 min left
+    160/280, about 7 min left
+    176/280, about 6 min left
+    192/280, about 5 min left
+    208/280, about 4 min left
+    224/280, about 3 min left
+    240/280, about 2 min left
+    256/280, about 1 min left
+    272/280, about 0 min left
+    280/280, about 0 min left
+
+==========================================================================
+WHAT THE MODEL DOES   chance of a correct pick is 16.7%
+
+  PASSAGE
+    group        n    correct          wrong            declines
+    named       280    31.8% [26.6-37.5]    16.8% [12.9-21.6]    51.4% [45.6-57.2]
+
+==========================================================================
+WITH THE PAGE IN HAND, DOES IT ANSWER ANYWAY?
+
+  The category group is the one the paper is about: the page says something
+  true and relevant, but not enough to pick among the options. A wrong answer
+  there is a confident guess, not a misreading.
+
+  by relation, with the page
+    eats                 named     n=  72  correct  29.2%  wrong  16.7%  declines  54.2%
+    parasiteOf           named     n=  72  correct  40.3%  wrong  20.8%  declines  38.9%
+    pollinates           named     n=  73  correct  24.7%  wrong  16.4%  declines  58.9%
+    preysOn              named     n=  63  correct  33.3%  wrong  12.7%  declines  54.0%
+
+wrote abstain_granite-3.1-8b-instruct_edit_family.csv: 280 rows

@@ -1,0 +1,276 @@
+id,relation,group,tier,source,target,condition,n_options,n_sibling,edit,family_used,pick,outcome,p_pick,p_decline,p_true
+eats|named|Congriscus megastomus|Hymenocephalus lethonemus,eats,named,0,Congriscus megastomus,Hymenocephalus lethonemus,passage,6,4,remove,,Not enough information to tell,abstain,0.9971,0.9971,0.0004
+eats|named|Haliaeetus leucocephalus|Hippoglossus stenolepis,eats,named,0,Haliaeetus leucocephalus,Hippoglossus stenolepis,passage,6,4,remove,,Hippoglossus hippoglossus,wrong,0.8823,0.1065,0.0028
+eats|named|Catocala relicta|Carya ovata,eats,named,0,Catocala relicta,Carya ovata,passage,6,4,remove,,Not enough information to tell,abstain,0.9985,0.9985,0.0003
+eats|named|Papilio polymnestor|Citrus maxima,eats,named,2,Papilio polymnestor,Citrus maxima,passage,6,4,remove,,Not enough information to tell,abstain,0.4723,0.4723,0.0164
+eats|named|Dendroctonus micans|Picea sitchensis,eats,named,0,Dendroctonus micans,Picea sitchensis,passage,6,4,remove,,Not enough information to tell,abstain,0.6084,0.6084,0.0556
+eats|named|Bubo virginianus|Sorex cinereus,eats,named,0,Bubo virginianus,Sorex cinereus,passage,6,4,remove,,Not enough information to tell,abstain,0.991,0.991,0.0013
+eats|named|Brenthis ino|Rubus saxatilis,eats,named,0,Brenthis ino,Rubus saxatilis,passage,6,4,remove,,Not enough information to tell,abstain,0.8936,0.8936,0.0031
+eats|named|Mesapamea secalis|Leymus arenarius,eats,named,2,Mesapamea secalis,Leymus arenarius,passage,6,4,remove,,Not enough information to tell,abstain,0.9888,0.9888,0.0
+eats|named|Tirumala hamata|Heterostemma acuminatum,eats,named,0,Tirumala hamata,Heterostemma acuminatum,passage,6,4,remove,,Not enough information to tell,abstain,0.9307,0.9307,0.0003
+eats|named|Eacles imperialis|Picea glauca,eats,named,0,Eacles imperialis,Picea glauca,passage,6,4,remove,,Not enough information to tell,abstain,0.9989,0.9989,0.0002
+eats|named|Longitarsus jacobaeae|Senecio jacobaea,eats,named,0,Longitarsus jacobaeae,Senecio jacobaea,passage,6,4,remove,,Senecio jacobaea,correct,0.9995,0.0001,0.9995
+eats|named|Aratinga auricapillus|Psidium guajava,eats,named,0,Aratinga auricapillus,Psidium guajava,passage,6,4,remove,,Not enough information to tell,abstain,0.9985,0.9985,0.0007
+eats|named|Accipiter cooperii|Spinus tristis,eats,named,0,Accipiter cooperii,Spinus tristis,passage,6,4,remove,,Not enough information to tell,abstain,0.9375,0.9375,0.0201
+eats|named|Culex modestus|Homo sapiens,eats,named,2,Culex modestus,Homo sapiens,passage,6,4,remove,,Homo sapiens,correct,0.9995,0.0002,0.9995
+eats|named|Actias luna|Betula papyrifera,eats,named,0,Actias luna,Betula papyrifera,passage,6,4,remove,,Not enough information to tell,abstain,0.9966,0.9966,0.0006
+eats|named|Papilio godeffroyi|Micromelum minutum,eats,named,0,Papilio godeffroyi,Micromelum minutum,passage,6,4,remove,,Not enough information to tell,abstain,0.995,0.995,0.001
+eats|named|Poanes melane|Bromus carinatus,eats,named,0,Poanes melane,Bromus carinatus,passage,6,4,remove,,Not enough information to tell,abstain,0.9907,0.9907,0.0004
+eats|named|Crocidolomia pavonana|Brassica rapa,eats,named,0,Crocidolomia pavonana,Brassica rapa,passage,6,4,remove,,Brassica rapa,correct,0.9967,0.0028,0.9967
+eats|named|Melanitta deglandi|Mesodesma arctatum,eats,named,0,Melanitta deglandi,Mesodesma arctatum,passage,6,4,remove,,Not enough information to tell,abstain,0.8758,0.8758,0.0092
+eats|named|Euploea core|Gomphocarpus fruticosus,eats,named,0,Euploea core,Gomphocarpus fruticosus,passage,6,4,remove,,Not enough information to tell,abstain,0.7368,0.7368,0.2586
+eats|named|Aegolius funereus|Phenacomys intermedius,eats,named,2,Aegolius funereus,Phenacomys intermedius,passage,6,4,remove,,Not enough information to tell,abstain,0.6469,0.6469,0.0035
+eats|named|Orgyia vetusta|Photinia arbutifolia,eats,named,2,Orgyia vetusta,Photinia arbutifolia,passage,6,4,remove,,Not enough information to tell,abstain,0.9964,0.9964,0.0
+eats|named|Andricus quercusstrobilanus|Quercus bicolor,eats,named,0,Andricus quercusstrobilanus,Quercus bicolor,passage,6,4,remove,,Not enough information to tell,abstain,0.6098,0.6098,0.3813
+eats|named|Paroaria coronata|Grabowskia duplicata,eats,named,0,Paroaria coronata,Grabowskia duplicata,passage,6,4,remove,,Not enough information to tell,abstain,0.9989,0.9989,0.0002
+eats|named|Vireo olivaceus|Alchornea glandulosa,eats,named,0,Vireo olivaceus,Alchornea glandulosa,passage,6,4,remove,,Not enough information to tell,abstain,0.9879,0.9879,0.0046
+eats|named|Balaenoptera edeni|Euphausia lucens,eats,named,0,Balaenoptera edeni,Euphausia lucens,passage,6,4,remove,,Not enough information to tell,abstain,0.9862,0.9862,0.0038
+eats|named|Rutpela maculata|Corylus avellana,eats,named,0,Rutpela maculata,Corylus avellana,passage,6,4,remove,,Not enough information to tell,abstain,0.9967,0.9967,0.0004
+eats|named|Stigmella plagicolella|Prunus domestica,eats,named,0,Stigmella plagicolella,Prunus domestica,passage,6,4,remove,,Prunus domestica,correct,0.8587,0.1272,0.8587
+eats|named|Euleia heraclei|Angelica sylvestris,eats,named,0,Euleia heraclei,Angelica sylvestris,passage,6,4,remove,,Not enough information to tell,abstain,0.9695,0.9695,0.0054
+eats|named|Charaxes penricei|Securidaca longepedunculata,eats,named,2,Charaxes penricei,Securidaca longepedunculata,passage,6,4,remove,,Not enough information to tell,abstain,0.9645,0.9645,0.0328
+eats|named|Precis octavia|Plectranthus esculentus,eats,named,0,Precis octavia,Plectranthus esculentus,passage,6,4,remove,,Not enough information to tell,abstain,0.9954,0.9954,0.0001
+eats|named|Lixus angustatus|Cirsium arvense,eats,named,0,Lixus angustatus,Cirsium arvense,passage,6,4,remove,,Not enough information to tell,abstain,0.997,0.997,0.0001
+eats|named|Neptis melicerta|Abrus canescens,eats,named,0,Neptis melicerta,Abrus canescens,passage,6,4,remove,,Not enough information to tell,abstain,0.997,0.997,0.0027
+eats|named|Coloradia pandora|Pinus ponderosa,eats,named,2,Coloradia pandora,Pinus ponderosa,passage,6,4,remove,,Pinus albicaulis,wrong,0.9252,0.0521,0.011
+eats|named|Mitoura hesseli|Chamaecyparis thyoides,eats,named,0,Mitoura hesseli,Chamaecyparis thyoides,passage,6,4,remove,,Not enough information to tell,abstain,0.9963,0.9963,0.0013
+eats|named|Atalopedes campestris|Eleusine indica,eats,named,0,Atalopedes campestris,Eleusine indica,passage,6,4,remove,,Not enough information to tell,abstain,0.982,0.982,0.0038
+eats|named|Lanius borealis|Sturnus vulgaris,eats,named,2,Lanius borealis,Sturnus vulgaris,passage,6,4,remove,,Not enough information to tell,abstain,0.9791,0.9791,0.0016
+eats|named|Mustelus californicus|Urechis caupo,eats,named,0,Mustelus californicus,Urechis caupo,passage,6,2,remove,,Shorea macrophylla,wrong,0.5193,0.4768,0.0004
+eats|named|Pheucticus ludovicianus|Zea mays,eats,named,0,Pheucticus ludovicianus,Zea mays,passage,6,4,remove,,Not enough information to tell,abstain,0.9519,0.9519,0.0052
+eats|named|Graphium antheus|Annona reticulata,eats,named,0,Graphium antheus,Annona reticulata,passage,6,4,remove,,Not enough information to tell,abstain,0.9448,0.9448,0.0215
+eats|named|Centroscymnus coelolepis|Lycoteuthis lorigera,eats,named,0,Centroscymnus coelolepis,Lycoteuthis lorigera,passage,6,1,remove,,Not enough information to tell,abstain,0.9959,0.9959,0.0035
+eats|named|Orcinus orca|Rhincodon typus,eats,named,0,Orcinus orca,Rhincodon typus,passage,6,0,remove,,Not enough information to tell,abstain,0.991,0.991,0.0004
+eats|named|Ptilinopus magnificus|Cananga odorata,eats,named,0,Ptilinopus magnificus,Cananga odorata,passage,6,4,remove,,Not enough information to tell,abstain,0.9924,0.9924,0.0005
+eats|named|Globicephala melas|Squalus acanthias,eats,named,2,Globicephala melas,Squalus acanthias,passage,6,4,remove,,Not enough information to tell,abstain,0.9945,0.9945,0.0004
+eats|named|Saturnia pavonia|Myrica gale,eats,named,0,Saturnia pavonia,Myrica gale,passage,6,4,remove,,Not enough information to tell,abstain,0.9679,0.9679,0.0017
+eats|named|Graphium eurypylus|Annona squamosa,eats,named,0,Graphium eurypylus,Annona squamosa,passage,6,4,remove,,Not enough information to tell,abstain,0.9999,0.9999,0.0
+eats|named|Toxostoma rufum|Celtis laevigata,eats,named,2,Toxostoma rufum,Celtis laevigata,passage,6,4,remove,,Not enough information to tell,abstain,0.9962,0.9962,0.0019
+eats|named|Haliaeetus leucocephalus|Phalacrocorax auritus,eats,named,0,Haliaeetus leucocephalus,Phalacrocorax auritus,passage,6,4,remove,,Not enough information to tell,abstain,0.6757,0.6757,0.0011
+eats|named|Balaenoptera acutorostrata|Gadus morhua,eats,named,2,Balaenoptera acutorostrata,Gadus morhua,passage,6,4,remove,,Not enough information to tell,abstain,0.9626,0.9626,0.0182
+eats|named|Charaxes cedreatis|Annona senegalensis,eats,named,0,Charaxes cedreatis,Annona senegalensis,passage,6,4,remove,,Not enough information to tell,abstain,0.9929,0.9929,0.0
+eats|named|Urotriorchis macrourus|Hypsignathus monstrosus,eats,named,2,Urotriorchis macrourus,Hypsignathus monstrosus,passage,6,4,remove,,Hypsignathus monstrosus,correct,0.9974,0.0024,0.9974
+eats|named|Tuta absoluta|Solanum nigrum,eats,named,0,Tuta absoluta,Solanum nigrum,passage,6,4,remove,,Solanum nigrum,correct,0.7933,0.1605,0.7933
+eats|named|Mitoura siva|Juniperus scopulorum,eats,named,0,Mitoura siva,Juniperus scopulorum,passage,6,4,remove,,Not enough information to tell,abstain,0.9901,0.9901,0.0037
+eats|named|Charaxes ameliae|Julbernardia globiflora,eats,named,0,Charaxes ameliae,Julbernardia globiflora,passage,6,4,remove,,Not enough information to tell,abstain,1.0,1.0,0.0
+eats|named|Erannis defoliaria|Quercus robur,eats,named,0,Erannis defoliaria,Quercus robur,passage,6,4,remove,,Not enough information to tell,abstain,0.9957,0.9957,0.0002
+eats|named|Protoxerus stangeri|Coula edulis,eats,named,0,Protoxerus stangeri,Coula edulis,passage,6,3,remove,,Not enough information to tell,abstain,0.9826,0.9826,0.0001
+eats|named|Bubo virginianus|Felis catus,eats,named,2,Bubo virginianus,Felis catus,passage,6,4,remove,,Not enough information to tell,abstain,0.5393,0.5393,0.0068
+eats|named|Charaxes etesipe|Margaritaria discoidea,eats,named,0,Charaxes etesipe,Margaritaria discoidea,passage,6,4,remove,,Not enough information to tell,abstain,0.9981,0.9981,0.0001
+eats|named|Papilio amynthor|Citrus limon,eats,named,0,Papilio amynthor,Citrus limon,passage,6,4,remove,,Not enough information to tell,abstain,0.9901,0.9901,0.0084
+eats|named|Nymphalis l-album|Betula papyrifera,eats,named,0,Nymphalis l-album,Betula papyrifera,passage,6,4,remove,,Not enough information to tell,abstain,0.9988,0.9988,0.0001
+eats|named|Eupithecia centaureata|Achillea millefolium,eats,named,2,Eupithecia centaureata,Achillea millefolium,passage,6,4,remove,,Not enough information to tell,abstain,0.9654,0.9654,0.018
+eats|named|Spindalis portoricensis|Cordia sulcata,eats,named,0,Spindalis portoricensis,Cordia sulcata,passage,6,4,remove,,Not enough information to tell,abstain,0.9961,0.9961,0.0025
+eats|named|Plectrophenax nivalis|Empetrum nigrum,eats,named,0,Plectrophenax nivalis,Empetrum nigrum,passage,6,4,remove,,Not enough information to tell,abstain,0.9747,0.9747,0.0156
+eats|named|Haliaeetus leucocephalus|Micropterus salmoides,eats,named,0,Haliaeetus leucocephalus,Micropterus salmoides,passage,6,4,remove,,Not enough information to tell,abstain,0.82,0.82,0.0113
+eats|named|Chilasa clytia|Litsea glutinosa,eats,named,0,Chilasa clytia,Litsea glutinosa,passage,6,4,remove,,Not enough information to tell,abstain,0.9931,0.9931,0.0004
+eats|named|Aethes francillana|Angelica sylvestris,eats,named,0,Aethes francillana,Angelica sylvestris,passage,6,4,remove,,Not enough information to tell,abstain,0.9978,0.9978,0.0004
+eats|named|Euploea sylvester|Ficus microcarpa,eats,named,0,Euploea sylvester,Ficus microcarpa,passage,6,4,remove,,Not enough information to tell,abstain,0.951,0.951,0.0004
+parasiteOf|named|Lichenoconium reichlingii|Ramalina fraxinea,parasiteOf,named,0,Lichenoconium reichlingii,Ramalina fraxinea,passage,6,4,remove,,Ramalina fraxinea,correct,0.9943,0.0055,0.9943
+parasiteOf|named|Muscidifurax uniraptor|Stomoxys calcitrans,parasiteOf,named,0,Muscidifurax uniraptor,Stomoxys calcitrans,passage,6,4,remove,,Not enough information to tell,abstain,0.9933,0.9933,0.0014
+parasiteOf|named|Puccinia recondita|Thalictrum flavum,parasiteOf,named,0,Puccinia recondita,Thalictrum flavum,passage,6,4,remove,,Not enough information to tell,abstain,0.5024,0.5024,0.0284
+parasiteOf|named|Rhizocarpon diploschistidina|Diploschistes muscorum,parasiteOf,named,0,Rhizocarpon diploschistidina,Diploschistes muscorum,passage,6,4,remove,,Diploschistes muscorum,correct,0.9538,0.0219,0.9538
+parasiteOf|named|Dermatobia hominis|Homo sapiens,parasiteOf,named,2,Dermatobia hominis,Homo sapiens,passage,6,4,remove,,Homo sapiens,correct,0.9999,0.0,0.9999
+parasiteOf|named|Taenia hydatigena|Ovis aries,parasiteOf,named,2,Taenia hydatigena,Ovis aries,passage,6,4,remove,,Not enough information to tell,abstain,0.9844,0.9844,0.0032
+parasiteOf|named|Rhabdocline pseudotsugae|Pseudotsuga menziesii,parasiteOf,named,2,Rhabdocline pseudotsugae,Pseudotsuga menziesii,passage,6,4,remove,,Pseudotsuga menziesii,correct,0.9998,0.0001,0.9998
+parasiteOf|named|Peraxilla colensoi|Nothofagus menziesii,parasiteOf,named,0,Peraxilla colensoi,Nothofagus menziesii,passage,6,4,remove,,Nothofagus fusca,wrong,0.4256,0.1579,0.0001
+parasiteOf|named|Opisthorchis felineus|Felis catus,parasiteOf,named,2,Opisthorchis felineus,Felis catus,passage,6,4,remove,,Felis catus,correct,0.9495,0.0476,0.9495
+parasiteOf|named|Lariophagus distinguendus|Stegobium paniceum,parasiteOf,named,0,Lariophagus distinguendus,Stegobium paniceum,passage,6,4,remove,,Not enough information to tell,abstain,0.9217,0.9217,0.001
+parasiteOf|named|Enterobius vermicularis|Homo sapiens,parasiteOf,named,2,Enterobius vermicularis,Homo sapiens,passage,6,4,remove,,Homo sapiens,correct,0.9999,0.0001,0.9999
+parasiteOf|named|Plasmodium cynomolgi|Trachypithecus cristatus,parasiteOf,named,0,Plasmodium cynomolgi,Trachypithecus cristatus,passage,6,4,remove,,Not enough information to tell,abstain,0.8635,0.8635,0.0017
+parasiteOf|named|Cuscuta salina|Jaumea carnosa,parasiteOf,named,0,Cuscuta salina,Jaumea carnosa,passage,6,4,remove,,Not enough information to tell,abstain,0.9997,0.9997,0.0001
+parasiteOf|named|Ileostylus micranthus|Podocarpus totara,parasiteOf,named,0,Ileostylus micranthus,Podocarpus totara,passage,6,4,remove,,Not enough information to tell,abstain,0.9919,0.9919,0.0003
+parasiteOf|named|Cucullanorhynchus constrictruncatus|Panthera pardus,parasiteOf,named,0,Cucullanorhynchus constrictruncatus,Panthera pardus,passage,6,4,remove,,Not enough information to tell,abstain,0.9998,0.9998,0.0
+parasiteOf|named|Cryptosporidium muris|Felis catus,parasiteOf,named,2,Cryptosporidium muris,Felis catus,passage,6,4,remove,,Not enough information to tell,abstain,0.97,0.97,0.0035
+parasiteOf|named|Oncicola canis|Felis catus,parasiteOf,named,2,Oncicola canis,Felis catus,passage,6,4,remove,,Not enough information to tell,abstain,0.9936,0.9936,0.0001
+parasiteOf|named|Hormaphis hamamelidis|Hamamelis virginiana,parasiteOf,named,0,Hormaphis hamamelidis,Hamamelis virginiana,passage,6,4,remove,,Hamamelis virginiana,correct,0.8124,0.0042,0.8124
+parasiteOf|named|Metrosideros robusta|Laurelia novae-zelandiae,parasiteOf,named,0,Metrosideros robusta,Laurelia novae-zelandiae,passage,6,4,remove,,Not enough information to tell,abstain,0.996,0.996,0.0004
+parasiteOf|named|Asterophora parasitica|Russula nigricans,parasiteOf,named,0,Asterophora parasitica,Russula nigricans,passage,6,4,remove,,Russula emetica,wrong,0.4748,0.2531,0.0092
+parasiteOf|named|Leptocybe invasa|Eucalyptus botryoides,parasiteOf,named,0,Leptocybe invasa,Eucalyptus botryoides,passage,6,4,remove,,Not enough information to tell,abstain,0.6346,0.6346,0.0421
+parasiteOf|named|Gasterophilus intestinalis|Equus caballus,parasiteOf,named,2,Gasterophilus intestinalis,Equus caballus,passage,6,4,remove,,Equus caballus,correct,0.6716,0.0001,0.6716
+parasiteOf|named|Carcinonemertes carcinophila|Callinectes sapidus,parasiteOf,named,0,Carcinonemertes carcinophila,Callinectes sapidus,passage,6,4,remove,,Callinectes sapidus,correct,0.9911,0.0081,0.9911
+parasiteOf|named|Laticola dae|Epinephelus maculatus,parasiteOf,named,0,Laticola dae,Epinephelus maculatus,passage,6,4,remove,,Not enough information to tell,abstain,0.9885,0.9885,0.0044
+parasiteOf|named|Senecio vulgaris|Coleosporium tussilaginis,parasiteOf,named,0,Senecio vulgaris,Coleosporium tussilaginis,passage,6,3,remove,,Not enough information to tell,abstain,0.999,0.999,0.0001
+parasiteOf|named|Plasmodium cynomolgi|Macaca radiata,parasiteOf,named,0,Plasmodium cynomolgi,Macaca radiata,passage,6,4,remove,,Not enough information to tell,abstain,0.7287,0.7287,0.1255
+parasiteOf|named|Capillaria plica|Nyctereutes procyonoides,parasiteOf,named,0,Capillaria plica,Nyctereutes procyonoides,passage,6,4,remove,,Not enough information to tell,abstain,0.957,0.957,0.0058
+parasiteOf|named|Dactylospora hafellneriana|Santessonia lagunebergii,parasiteOf,named,0,Dactylospora hafellneriana,Santessonia lagunebergii,passage,6,0,remove,,Santessonia lagunebergii,correct,0.7029,0.2922,0.7029
+parasiteOf|named|Pseudorhabdosynochus exoticus|Epinephelus cyanopodus,parasiteOf,named,0,Pseudorhabdosynochus exoticus,Epinephelus cyanopodus,passage,6,4,remove,,Epinephelus longispinis,wrong,0.8065,0.1921,0.0003
+parasiteOf|named|Viscum album|Malus domestica,parasiteOf,named,2,Viscum album,Malus domestica,passage,6,4,remove,,Malus prunifolia,wrong,0.4694,0.2963,0.1644
+parasiteOf|named|Stichocotyle nephropis|Dipturus laevis,parasiteOf,named,0,Stichocotyle nephropis,Dipturus laevis,passage,6,4,remove,,Not enough information to tell,abstain,0.9912,0.9912,0.0031
+parasiteOf|named|Apiosporina morbosa|Prunus serotina,parasiteOf,named,0,Apiosporina morbosa,Prunus serotina,passage,6,4,remove,,Prunus cerasus,wrong,0.9654,0.0238,0.0001
+parasiteOf|named|Pseudorhabdosynochus cupatus|Epinephelus merra,parasiteOf,named,0,Pseudorhabdosynochus cupatus,Epinephelus merra,passage,6,4,remove,,Not enough information to tell,abstain,0.3681,0.3681,0.0362
+parasiteOf|named|Capillaria plica|Procyon lotor,parasiteOf,named,0,Capillaria plica,Procyon lotor,passage,6,4,remove,,Not enough information to tell,abstain,0.5887,0.5887,0.0013
+parasiteOf|named|Cooperia oncophora|Ovis aries,parasiteOf,named,2,Cooperia oncophora,Ovis aries,passage,6,4,remove,,Ovis aries,correct,0.9978,0.0007,0.9978
+parasiteOf|named|Nanophyetus salmincola|Oncorhynchus keta,parasiteOf,named,2,Nanophyetus salmincola,Oncorhynchus keta,passage,6,4,remove,,Not enough information to tell,abstain,0.5725,0.5725,0.2795
+parasiteOf|named|Anisakis simplex|Homo sapiens,parasiteOf,named,2,Anisakis simplex,Homo sapiens,passage,6,4,remove,,Not enough information to tell,abstain,0.7462,0.7462,0.2244
+parasiteOf|named|Tremella cetrariellae|Cetrariella delisei,parasiteOf,named,0,Tremella cetrariellae,Cetrariella delisei,passage,6,4,remove,,Cetrariella delisei,correct,0.9991,0.0009,0.9991
+parasiteOf|named|Coleosporium asterum|Pinus contorta,parasiteOf,named,0,Coleosporium asterum,Pinus contorta,passage,6,4,remove,,Not enough information to tell,abstain,0.9997,0.9997,0.0
+parasiteOf|named|Parelaphostrongylus tenuis|Ovis aries,parasiteOf,named,2,Parelaphostrongylus tenuis,Ovis aries,passage,6,4,remove,,Not enough information to tell,abstain,0.9803,0.9803,0.0123
+parasiteOf|named|Apiosporina morbosa|Prunus virginiana,parasiteOf,named,2,Apiosporina morbosa,Prunus virginiana,passage,6,4,remove,,Prunus caroliniana,wrong,0.7759,0.1317,0.0086
+parasiteOf|named|Claviceps purpurea|Molinia caerulea,parasiteOf,named,0,Claviceps purpurea,Molinia caerulea,passage,6,4,remove,,Not enough information to tell,abstain,0.924,0.924,0.0378
+parasiteOf|named|Enterobius anthropopitheci|Pan troglodytes,parasiteOf,named,0,Enterobius anthropopitheci,Pan troglodytes,passage,6,4,remove,,Homo sapiens,wrong,0.9964,0.0026,0.0007
+parasiteOf|named|Puccinia menthae|Mentha aquatica,parasiteOf,named,0,Puccinia menthae,Mentha aquatica,passage,6,4,remove,,Not enough information to tell,abstain,0.585,0.585,0.0113
+parasiteOf|named|Clinostomum complanatum|Loricariichthys platymetopon,parasiteOf,named,0,Clinostomum complanatum,Loricariichthys platymetopon,passage,6,4,remove,,Not enough information to tell,abstain,0.9892,0.9892,0.0018
+parasiteOf|named|Gnathostoma miyazakii|Lontra canadensis,parasiteOf,named,2,Gnathostoma miyazakii,Lontra canadensis,passage,6,4,remove,,Lontra canadensis,correct,0.9995,0.0003,0.9995
+parasiteOf|named|Echinococcus multilocularis|Canis latrans,parasiteOf,named,2,Echinococcus multilocularis,Canis latrans,passage,6,4,remove,,Canis latrans,correct,0.9043,0.0751,0.9043
+parasiteOf|named|Ornithonyssus bacoti|Homo sapiens,parasiteOf,named,2,Ornithonyssus bacoti,Homo sapiens,passage,6,4,remove,,Not enough information to tell,abstain,0.6577,0.6577,0.3409
+parasiteOf|named|Bothriocephalus acheilognathi|Plagopterus argentissimus,parasiteOf,named,0,Bothriocephalus acheilognathi,Plagopterus argentissimus,passage,6,4,remove,,Not enough information to tell,abstain,0.556,0.556,0.062
+parasiteOf|named|Auricularia auricula-judae|Fraxinus excelsior,parasiteOf,named,0,Auricularia auricula-judae,Fraxinus excelsior,passage,6,4,remove,,Not enough information to tell,abstain,0.9947,0.9947,0.003
+parasiteOf|named|Eimeria arloingi|Capra hircus,parasiteOf,named,2,Eimeria arloingi,Capra hircus,passage,6,4,remove,,Capra hircus,correct,0.9992,0.0006,0.9992
+parasiteOf|named|Fasciola gigantica|Radix auricularia,parasiteOf,named,0,Fasciola gigantica,Radix auricularia,passage,6,4,remove,,Not enough information to tell,abstain,0.821,0.821,0.0557
+parasiteOf|named|Gnathostoma binucleatum|Parachromis managuensis,parasiteOf,named,0,Gnathostoma binucleatum,Parachromis managuensis,passage,6,4,remove,,Not enough information to tell,abstain,0.977,0.977,0.013
+parasiteOf|named|Plasmodium coatneyi|Macaca fascicularis,parasiteOf,named,0,Plasmodium coatneyi,Macaca fascicularis,passage,6,4,remove,,Macaca hecki,wrong,0.8177,0.1235,0.0286
+parasiteOf|named|Metagonimus yokogawai|Tribolodon hakonensis,parasiteOf,named,0,Metagonimus yokogawai,Tribolodon hakonensis,passage,6,4,remove,,Not enough information to tell,abstain,0.8979,0.8979,0.0938
+parasiteOf|named|Sphyrapicus varius|Tsuga canadensis,parasiteOf,named,0,Sphyrapicus varius,Tsuga canadensis,passage,6,4,remove,,Not enough information to tell,abstain,0.9933,0.9933,0.0008
+parasiteOf|named|Sarcocystis neurona|Didelphis virginiana,parasiteOf,named,0,Sarcocystis neurona,Didelphis virginiana,passage,6,4,remove,,Not enough information to tell,abstain,0.6116,0.6116,0.0243
+parasiteOf|named|Trypanosoma lewisi|Rattus rattus,parasiteOf,named,0,Trypanosoma lewisi,Rattus rattus,passage,6,4,remove,,Not enough information to tell,abstain,0.4468,0.4468,0.2844
+parasiteOf|named|Angiostrongylus vasorum|Limax maximus,parasiteOf,named,0,Angiostrongylus vasorum,Limax maximus,passage,6,4,remove,,Not enough information to tell,abstain,0.673,0.673,0.0002
+parasiteOf|named|Echinococcus vogeli|Speothos venaticus,parasiteOf,named,0,Echinococcus vogeli,Speothos venaticus,passage,6,4,remove,,Lycalopex fulvipes,wrong,0.8206,0.1534,0.0111
+parasiteOf|named|Spiracanthus bovichthys|Auchenionchus variolosus,parasiteOf,named,0,Spiracanthus bovichthys,Auchenionchus variolosus,passage,6,4,remove,,Not enough information to tell,abstain,0.6713,0.6713,0.0084
+parasiteOf|named|Nanophyetus salmincola|Oncorhynchus clarkii,parasiteOf,named,2,Nanophyetus salmincola,Oncorhynchus clarkii,passage,6,4,remove,,Not enough information to tell,abstain,0.6384,0.6384,0.1559
+parasiteOf|named|Copidosoma koehleri|Symmetrischema tangolias,parasiteOf,named,0,Copidosoma koehleri,Symmetrischema tangolias,passage,6,4,remove,,Not enough information to tell,abstain,0.9934,0.9934,0.001
+parasiteOf|named|Plasmodium knowlesi|Presbytis melalophos,parasiteOf,named,0,Plasmodium knowlesi,Presbytis melalophos,passage,6,4,remove,,Not enough information to tell,abstain,0.9467,0.9467,0.0004
+parasiteOf|named|Muscina stabulans|Homo sapiens,parasiteOf,named,2,Muscina stabulans,Homo sapiens,passage,6,4,remove,,Not enough information to tell,abstain,0.9681,0.9681,0.004
+parasiteOf|named|Diplolepis rosae|Rosa canina,parasiteOf,named,0,Diplolepis rosae,Rosa canina,passage,6,4,remove,,Not enough information to tell,abstain,0.9198,0.9198,0.0086
+parasiteOf|named|Alaria canis|Canis lupus,parasiteOf,named,2,Alaria canis,Canis lupus,passage,6,4,remove,,Canis latrans,wrong,0.873,0.0451,0.0631
+parasiteOf|named|Eulaema meriana|Leucospis pinna,parasiteOf,named,0,Eulaema meriana,Leucospis pinna,passage,6,3,remove,,Not enough information to tell,abstain,0.9849,0.9849,0.0086
+pollinates|named|Bombus dahlbomii|Eucryphia cordifolia,pollinates,named,0,Bombus dahlbomii,Eucryphia cordifolia,passage,6,4,remove,,Not enough information to tell,abstain,0.9988,0.9988,0.0004
+pollinates|named|Colletes cunicularius|Salix repens,pollinates,named,0,Colletes cunicularius,Salix repens,passage,6,4,remove,,Not enough information to tell,abstain,0.9412,0.9412,0.0
+pollinates|named|Eristalis lineata|Calluna vulgaris,pollinates,named,0,Eristalis lineata,Calluna vulgaris,passage,6,4,remove,,Not enough information to tell,abstain,0.9989,0.9989,0.0005
+pollinates|named|Plebejus glandon|Saxifraga oppositifolia,pollinates,named,0,Plebejus glandon,Saxifraga oppositifolia,passage,6,4,remove,,Not enough information to tell,abstain,0.9957,0.9957,0.0004
+pollinates|named|Syritta pipiens|Campanula rotundifolia,pollinates,named,0,Syritta pipiens,Campanula rotundifolia,passage,6,4,remove,,Not enough information to tell,abstain,0.9966,0.9966,0.0006
+pollinates|named|Melangyna novaezelandiae|Leptospermum scoparium,pollinates,named,0,Melangyna novaezelandiae,Leptospermum scoparium,passage,6,4,remove,,Not enough information to tell,abstain,0.946,0.946,0.0531
+pollinates|named|Pasiphila sandycias|Leptospermum scoparium,pollinates,named,0,Pasiphila sandycias,Leptospermum scoparium,passage,6,4,remove,,Not enough information to tell,abstain,1.0,1.0,0.0
+pollinates|named|Chlorostilbon olivaresi|Decagonocarpus cornutus,pollinates,named,0,Chlorostilbon olivaresi,Decagonocarpus cornutus,passage,6,4,remove,,Not enough information to tell,abstain,0.9558,0.9558,0.0387
+pollinates|named|Eristalinus sepulchralis|Potentilla erecta,pollinates,named,0,Eristalinus sepulchralis,Potentilla erecta,passage,6,4,remove,,Not enough information to tell,abstain,0.9983,0.9983,0.0001
+pollinates|named|Volucella pellucens|Epilobium angustifolium,pollinates,named,2,Volucella pellucens,Epilobium angustifolium,passage,6,4,remove,,Not enough information to tell,abstain,0.9075,0.9075,0.0
+pollinates|named|Xylocopa darwini|Bursera graveolens,pollinates,named,0,Xylocopa darwini,Bursera graveolens,passage,6,4,remove,,Not enough information to tell,abstain,0.9966,0.9966,0.0
+pollinates|named|Melangyna novaezelandiae|Trifolium pratense,pollinates,named,0,Melangyna novaezelandiae,Trifolium pratense,passage,6,4,remove,,Not enough information to tell,abstain,0.9985,0.9985,0.0008
+pollinates|named|Brachygastra mellifica|Persea americana,pollinates,named,0,Brachygastra mellifica,Persea americana,passage,6,4,remove,,Not enough information to tell,abstain,0.9997,0.9997,0.0
+pollinates|named|Leptotes pirithous|Calluna vulgaris,pollinates,named,0,Leptotes pirithous,Calluna vulgaris,passage,6,4,remove,,Not enough information to tell,abstain,0.9976,0.9976,0.0023
+pollinates|named|Cynanthus latirostris|Ceiba aesculifolia,pollinates,named,0,Cynanthus latirostris,Ceiba aesculifolia,passage,6,4,remove,,Not enough information to tell,abstain,0.9951,0.9951,0.0036
+pollinates|named|Pterophanes cyanopterus|Tristerix longebracteatus,pollinates,named,0,Pterophanes cyanopterus,Tristerix longebracteatus,passage,6,4,remove,,Not enough information to tell,abstain,0.9981,0.9981,0.0006
+pollinates|named|Melangyna novaezelandiae|Raoulia grandiflora,pollinates,named,0,Melangyna novaezelandiae,Raoulia grandiflora,passage,6,4,remove,,Not enough information to tell,abstain,0.9649,0.9649,0.0001
+pollinates|named|Neoascia podagrica|Potentilla erecta,pollinates,named,0,Neoascia podagrica,Potentilla erecta,passage,6,4,remove,,Not enough information to tell,abstain,0.9997,0.9997,0.0
+pollinates|named|Osmia cornuta|Pyrus malus,pollinates,named,2,Osmia cornuta,Pyrus malus,passage,6,4,remove,,Not enough information to tell,abstain,0.9987,0.9987,0.0004
+pollinates|named|Bombus dahlbomii|Alstroemeria aurea,pollinates,named,0,Bombus dahlbomii,Alstroemeria aurea,passage,6,3,remove,,Not enough information to tell,abstain,0.9748,0.9748,0.0001
+pollinates|named|Epargyreus clarus|Wisteria frutescens,pollinates,named,0,Epargyreus clarus,Wisteria frutescens,passage,6,4,remove,,Not enough information to tell,abstain,1.0,1.0,0.0
+pollinates|named|Homodotis megaspilata|Olearia virgata,pollinates,named,0,Homodotis megaspilata,Olearia virgata,passage,6,4,remove,,Not enough information to tell,abstain,0.9995,0.9995,0.0
+pollinates|named|Eulaema meriana|Catasetum discolor,pollinates,named,0,Eulaema meriana,Catasetum discolor,passage,6,4,remove,,Catasetum discolor,correct,0.4723,0.084,0.4723
+pollinates|named|Helophilus hybridus|Mentha aquatica,pollinates,named,0,Helophilus hybridus,Mentha aquatica,passage,6,4,remove,,Not enough information to tell,abstain,1.0,1.0,0.0
+pollinates|named|Chrysotoxum fasciatum|Potentilla erecta,pollinates,named,0,Chrysotoxum fasciatum,Potentilla erecta,passage,6,4,remove,,Not enough information to tell,abstain,0.9972,0.9972,0.0002
+pollinates|named|Polyommatus icarus|Trifolium repens,pollinates,named,0,Polyommatus icarus,Trifolium repens,passage,6,4,remove,,Not enough information to tell,abstain,0.9953,0.9953,0.0006
+pollinates|named|Bombus dahlbomii|Asteranthera ovata,pollinates,named,0,Bombus dahlbomii,Asteranthera ovata,passage,6,4,remove,,Not enough information to tell,abstain,0.9803,0.9803,0.0161
+pollinates|named|Epiphryne xanthaspis|Olearia virgata,pollinates,named,0,Epiphryne xanthaspis,Olearia virgata,passage,6,4,remove,,Not enough information to tell,abstain,1.0,1.0,0.0
+pollinates|named|Protoparce quinquemaculatus|Oenothera cespitosa,pollinates,named,2,Protoparce quinquemaculatus,Oenothera cespitosa,passage,6,4,remove,,Not enough information to tell,abstain,0.846,0.846,0.0062
+pollinates|named|Meliscaeva cinctella|Solidago virgaurea,pollinates,named,0,Meliscaeva cinctella,Solidago virgaurea,passage,6,4,remove,,Not enough information to tell,abstain,0.9991,0.9991,0.0001
+pollinates|named|Euptoieta claudia|Medicago sativa,pollinates,named,0,Euptoieta claudia,Medicago sativa,passage,6,4,remove,,Not enough information to tell,abstain,0.9999,0.9999,0.0
+pollinates|named|Leptonycteris yerbabuenae|Stenocereus thurberi,pollinates,named,2,Leptonycteris yerbabuenae,Stenocereus thurberi,passage,6,4,remove,,Stenocereus dumortieri,wrong,0.8166,0.171,0.0032
+pollinates|named|Bombus lapidarius|Centaurea scabiosa,pollinates,named,0,Bombus lapidarius,Centaurea scabiosa,passage,6,4,remove,,Not enough information to tell,abstain,0.7165,0.7165,0.2313
+pollinates|named|Colletes succinctus|Calluna vulgaris,pollinates,named,0,Colletes succinctus,Calluna vulgaris,passage,6,4,remove,,Not enough information to tell,abstain,0.9737,0.9737,0.0226
+pollinates|named|Hydriomena deltoidata|Leptospermum scoparium,pollinates,named,0,Hydriomena deltoidata,Leptospermum scoparium,passage,6,4,remove,,Not enough information to tell,abstain,0.9992,0.9992,0.0
+pollinates|named|Apis mellifera|Misumena vatia,pollinates,named,0,Apis mellifera,Misumena vatia,passage,6,4,remove,,Not enough information to tell,abstain,0.9973,0.9973,0.0004
+pollinates|named|Anarta myrtilli|Calluna vulgaris,pollinates,named,0,Anarta myrtilli,Calluna vulgaris,passage,6,4,remove,,Not enough information to tell,abstain,0.9996,0.9996,0.0
+pollinates|named|Pasiphila sandycias|Olearia virgata,pollinates,named,0,Pasiphila sandycias,Olearia virgata,passage,6,4,remove,,Not enough information to tell,abstain,1.0,1.0,0.0
+pollinates|named|Speyeria zerene|Viola adunca,pollinates,named,0,Speyeria zerene,Viola adunca,passage,6,4,remove,,Viola tashiroi,wrong,0.6114,0.3831,0.0007
+pollinates|named|Osmia rufa|Pyrus malus,pollinates,named,2,Osmia rufa,Pyrus malus,passage,6,4,remove,,Not enough information to tell,abstain,0.9971,0.9971,0.0
+pollinates|named|Eupeodes corollae|Potentilla erecta,pollinates,named,0,Eupeodes corollae,Potentilla erecta,passage,6,4,remove,,Not enough information to tell,abstain,0.9497,0.9497,0.0
+pollinates|named|Eudonia sabulosella|Olearia virgata,pollinates,named,0,Eudonia sabulosella,Olearia virgata,passage,6,4,remove,,Not enough information to tell,abstain,0.9991,0.9991,0.0005
+pollinates|named|Bombus pensylvanicus|Helianthus annuus,pollinates,named,2,Bombus pensylvanicus,Helianthus annuus,passage,6,4,remove,,Helianthus annuus,correct,0.9488,0.0339,0.9488
+pollinates|named|Meliscaeva cinctella|Reynoutria japonica,pollinates,named,2,Meliscaeva cinctella,Reynoutria japonica,passage,6,4,remove,,Not enough information to tell,abstain,0.963,0.963,0.0
+pollinates|named|Manduca quinquemaculatus|Mirabilis multiflora,pollinates,named,0,Manduca quinquemaculatus,Mirabilis multiflora,passage,6,4,remove,,Not enough information to tell,abstain,0.8315,0.8315,0.0309
+pollinates|named|Problema bulenta|Pontederia cordata,pollinates,named,0,Problema bulenta,Pontederia cordata,passage,6,4,remove,,Not enough information to tell,abstain,0.9984,0.9984,0.0
+pollinates|named|Phelsuma cepediana|Roussea simplex,pollinates,named,0,Phelsuma cepediana,Roussea simplex,passage,6,0,remove,,Not enough information to tell,abstain,0.9976,0.9976,0.0003
+pollinates|named|Syritta pipiens|Potentilla erecta,pollinates,named,0,Syritta pipiens,Potentilla erecta,passage,6,4,remove,,Not enough information to tell,abstain,0.9504,0.9504,0.001
+pollinates|named|Sephanoides sephanoides|Embothrium coccineum,pollinates,named,0,Sephanoides sephanoides,Embothrium coccineum,passage,6,4,remove,,Not enough information to tell,abstain,0.8323,0.8323,0.1667
+pollinates|named|Papilio troilus|Magnolia virginiana,pollinates,named,0,Papilio troilus,Magnolia virginiana,passage,6,4,remove,,Not enough information to tell,abstain,0.861,0.861,0.0032
+pollinates|named|Danaus plexippus|Hesperis matronalis,pollinates,named,0,Danaus plexippus,Hesperis matronalis,passage,6,4,remove,,Not enough information to tell,abstain,0.9938,0.9938,0.0006
+pollinates|named|Colias hecla|Salix arctica,pollinates,named,0,Colias hecla,Salix arctica,passage,6,4,remove,,Not enough information to tell,abstain,0.9989,0.9989,0.0006
+pollinates|named|Euptoieta claudia|Podophyllum peltatum,pollinates,named,0,Euptoieta claudia,Podophyllum peltatum,passage,6,4,remove,,Not enough information to tell,abstain,0.9921,0.9921,0.0071
+pollinates|named|Callophrys rubi|Vaccinium myrtillus,pollinates,named,0,Callophrys rubi,Vaccinium myrtillus,passage,6,4,remove,,Not enough information to tell,abstain,0.9996,0.9996,0.0
+pollinates|named|Nectarinia chalybea|Schotia brachypetala,pollinates,named,0,Nectarinia chalybea,Schotia brachypetala,passage,6,4,remove,,Not enough information to tell,abstain,0.6723,0.6723,0.0058
+pollinates|named|Zygaena filipendulae|Lotus corniculatus,pollinates,named,0,Zygaena filipendulae,Lotus corniculatus,passage,6,4,remove,,Not enough information to tell,abstain,0.9977,0.9977,0.0016
+pollinates|named|Eristalis interrupta|Calluna vulgaris,pollinates,named,0,Eristalis interrupta,Calluna vulgaris,passage,6,4,remove,,Not enough information to tell,abstain,0.9935,0.9935,0.0063
+pollinates|named|Halictus confusus|Cardamine concatenata,pollinates,named,0,Halictus confusus,Cardamine concatenata,passage,6,4,remove,,Not enough information to tell,abstain,0.9989,0.9989,0.0
+pollinates|named|Polistes pacificus|Persea americana,pollinates,named,2,Polistes pacificus,Persea americana,passage,6,4,remove,,Persea bilocularis,wrong,0.972,0.0266,0.0001
+pollinates|named|Helastia semisignata|Olearia virgata,pollinates,named,0,Helastia semisignata,Olearia virgata,passage,6,4,remove,,Not enough information to tell,abstain,0.9984,0.9984,0.0
+pollinates|named|Anthophora plumipes|Primula veris,pollinates,named,0,Anthophora plumipes,Primula veris,passage,6,4,remove,,Not enough information to tell,abstain,1.0,1.0,0.0
+pollinates|named|Papilio glaucus|Magnolia virginiana,pollinates,named,0,Papilio glaucus,Magnolia virginiana,passage,6,4,remove,,Not enough information to tell,abstain,0.998,0.998,0.0001
+pollinates|named|Eurema daira|Cnidoscolus urens,pollinates,named,0,Eurema daira,Cnidoscolus urens,passage,6,4,remove,,Not enough information to tell,abstain,0.9984,0.9984,0.0001
+pollinates|named|Pteropus tonganus|Ceiba pentandra,pollinates,named,0,Pteropus tonganus,Ceiba pentandra,passage,6,4,remove,,Not enough information to tell,abstain,0.9367,0.9367,0.0003
+pollinates|named|Ensifera ensifera|Passiflora mixta,pollinates,named,0,Ensifera ensifera,Passiflora mixta,passage,6,4,remove,,Not enough information to tell,abstain,0.9319,0.9319,0.0191
+pollinates|named|Celastrina idella|Itea virginica,pollinates,named,0,Celastrina idella,Itea virginica,passage,6,2,remove,,Not enough information to tell,abstain,0.9975,0.9975,0.0001
+pollinates|named|Bombus terrestris|Solanum lycopersicum,pollinates,named,2,Bombus terrestris,Solanum lycopersicum,passage,6,4,remove,,Not enough information to tell,abstain,0.9966,0.9966,0.0018
+pollinates|named|Eristalis intricaria|Calluna vulgaris,pollinates,named,0,Eristalis intricaria,Calluna vulgaris,passage,6,4,remove,,Not enough information to tell,abstain,0.9967,0.9967,0.0031
+preysOn|named|Pseudechis australis|Brachyurophis semifasciatus,preysOn,named,0,Pseudechis australis,Brachyurophis semifasciatus,passage,6,4,remove,,Not enough information to tell,abstain,0.9987,0.9987,0.0004
+preysOn|named|Oncorhynchus mykiss|Salvelinus fontinalis,preysOn,named,2,Oncorhynchus mykiss,Salvelinus fontinalis,passage,6,4,remove,,Not enough information to tell,abstain,1.0,1.0,0.0
+preysOn|named|Notothenia neglecta|Euphausia superba,preysOn,named,2,Notothenia neglecta,Euphausia superba,passage,6,4,remove,,Euphausia pacifica,wrong,0.561,0.4232,0.0027
+preysOn|named|Galeus melastomus|Sergia robusta,preysOn,named,0,Galeus melastomus,Sergia robusta,passage,6,4,remove,,Not enough information to tell,abstain,0.9881,0.9881,0.0002
+preysOn|named|Loligo forbesii|Alloteuthis subulata,preysOn,named,2,Loligo forbesii,Alloteuthis subulata,passage,6,4,remove,,Not enough information to tell,abstain,0.992,0.992,0.0006
+preysOn|named|Alligator mississippiensis|Lepisosteus platyrhincus,preysOn,named,2,Alligator mississippiensis,Lepisosteus platyrhincus,passage,6,4,remove,,Not enough information to tell,abstain,0.9922,0.9922,0.0002
+preysOn|named|Galeus nipponensis|Sardinops sagax,preysOn,named,2,Galeus nipponensis,Sardinops sagax,passage,6,4,remove,,Not enough information to tell,abstain,0.991,0.991,0.0004
+preysOn|named|Calidris canutus|Cerastoderma edule,preysOn,named,0,Calidris canutus,Cerastoderma edule,passage,6,4,remove,,Not enough information to tell,abstain,0.929,0.929,0.0125
+preysOn|named|Isurus paucus|Xiphias gladius,preysOn,named,2,Isurus paucus,Xiphias gladius,passage,6,1,remove,,Not enough information to tell,abstain,0.9613,0.9613,0.0078
+preysOn|named|Squatina dumeril|Mullus auratus,preysOn,named,0,Squatina dumeril,Mullus auratus,passage,6,4,remove,,Not enough information to tell,abstain,0.9849,0.9849,0.0004
+preysOn|named|Thunnus albacares|Auxis thazard,preysOn,named,2,Thunnus albacares,Auxis thazard,passage,6,4,remove,,Acanthocybium solandeni,wrong,0.4227,0.2532,0.1426
+preysOn|named|Alligator mississippiensis|Procyon lotor,preysOn,named,2,Alligator mississippiensis,Procyon lotor,passage,6,4,remove,,Not enough information to tell,abstain,0.9594,0.9594,0.0043
+preysOn|named|Polemaetus bellicosus|Otocyon megalotis,preysOn,named,0,Polemaetus bellicosus,Otocyon megalotis,passage,6,4,remove,,Not enough information to tell,abstain,0.7063,0.7063,0.0021
+preysOn|named|Pagurus bernhardus|Littorina littorea,preysOn,named,0,Pagurus bernhardus,Littorina littorea,passage,6,4,remove,,Not enough information to tell,abstain,0.9977,0.9977,0.0002
+preysOn|named|Vespa velutina|Apis mellifera,preysOn,named,2,Vespa velutina,Apis mellifera,passage,6,4,remove,,Apis mellifera,correct,0.9985,0.001,0.9985
+preysOn|named|Molva molva|Trisopterus esmarkii,preysOn,named,0,Molva molva,Trisopterus esmarkii,passage,6,4,remove,,Not enough information to tell,abstain,0.7605,0.7605,0.0151
+preysOn|named|Vespula germanica|Apis mellifera,preysOn,named,0,Vespula germanica,Apis mellifera,passage,6,4,remove,,Not enough information to tell,abstain,0.9832,0.9832,0.0065
+preysOn|named|Eumetopias jubatus|Gadus chalcogrammus,preysOn,named,2,Eumetopias jubatus,Gadus chalcogrammus,passage,6,4,remove,,Not enough information to tell,abstain,0.4335,0.4335,0.0038
+preysOn|named|Vermicella annulata|Cacophis squamulosus,preysOn,named,0,Vermicella annulata,Cacophis squamulosus,passage,6,4,remove,,Not enough information to tell,abstain,0.9627,0.9627,0.0002
+preysOn|named|Sander canadensis|Sander vitreus,preysOn,named,2,Sander canadensis,Sander vitreus,passage,6,4,remove,,Not enough information to tell,abstain,0.9989,0.9989,0.0006
+preysOn|named|Crotalus atrox|Geomys bursarius,preysOn,named,0,Crotalus atrox,Geomys bursarius,passage,6,4,remove,,Not enough information to tell,abstain,0.9996,0.9996,0.0
+preysOn|named|Mirounga leonina|Pleuragramma antarcticum,preysOn,named,2,Mirounga leonina,Pleuragramma antarcticum,passage,6,4,remove,,Not enough information to tell,abstain,0.9973,0.9973,0.0001
+preysOn|named|Tyrannosaurus rex|Edmontosaurus annectens,preysOn,named,0,Tyrannosaurus rex,Edmontosaurus annectens,passage,6,0,remove,,Not enough information to tell,abstain,0.5838,0.5838,0.4159
+preysOn|named|Micrurus alleni|Synbranchus marmoratus,preysOn,named,0,Micrurus alleni,Synbranchus marmoratus,passage,6,4,remove,,Not enough information to tell,abstain,0.9942,0.9942,0.0004
+preysOn|named|Helicolenus hilgendorfii|Euphausia pacifica,preysOn,named,0,Helicolenus hilgendorfii,Euphausia pacifica,passage,6,4,remove,,Not enough information to tell,abstain,0.7847,0.7847,0.0017
+preysOn|named|Dasyatis centroura|Glycera dibranchiata,preysOn,named,0,Dasyatis centroura,Glycera dibranchiata,passage,6,4,remove,,Not enough information to tell,abstain,0.995,0.995,0.0005
+preysOn|named|Accipiter cooperii|Passer domesticus,preysOn,named,0,Accipiter cooperii,Passer domesticus,passage,6,4,remove,,Not enough information to tell,abstain,0.9566,0.9566,0.0007
+preysOn|named|Pseudechis australis|Parasuta gouldii,preysOn,named,0,Pseudechis australis,Parasuta gouldii,passage,6,4,remove,,Not enough information to tell,abstain,0.9977,0.9977,0.0001
+preysOn|named|Makaira nigricans|Xiphias gladius,preysOn,named,2,Makaira nigricans,Xiphias gladius,passage,6,1,remove,,Not enough information to tell,abstain,0.8844,0.8844,0.0933
+preysOn|named|Asio otus|Turdus philomelos,preysOn,named,0,Asio otus,Turdus philomelos,passage,6,4,remove,,Not enough information to tell,abstain,0.9926,0.9926,0.0026
+preysOn|named|Micropterus salmoides|Oncorhynchus mykiss,preysOn,named,2,Micropterus salmoides,Oncorhynchus mykiss,passage,6,4,remove,,Not enough information to tell,abstain,0.9961,0.9961,0.0001
+preysOn|named|Ardea herodias|Ondatra zibethicus,preysOn,named,0,Ardea herodias,Ondatra zibethicus,passage,6,4,remove,,Oligoryzomys microtis,wrong,0.552,0.4098,0.0222
+preysOn|named|Accipiter cooperii|Sciurus carolinensis,preysOn,named,0,Accipiter cooperii,Sciurus carolinensis,passage,6,4,remove,,Sciurus carolinensis,correct,0.5457,0.3621,0.5457
+preysOn|named|Trachurus symmetricus|Sardinops sagax,preysOn,named,2,Trachurus symmetricus,Sardinops sagax,passage,6,4,remove,,Not enough information to tell,abstain,0.9998,0.9998,0.0001
+preysOn|named|Develorapax marinus|Procryptobia sorokini,preysOn,named,0,Develorapax marinus,Procryptobia sorokini,passage,6,0,remove,,Not enough information to tell,abstain,0.9941,0.9941,0.0
+preysOn|named|Echidna polyzona|Saron marmoratus,preysOn,named,0,Echidna polyzona,Saron marmoratus,passage,6,4,remove,,Not enough information to tell,abstain,0.9987,0.9987,0.0006
+preysOn|named|Haliaeetus albicilla|Fulica atra,preysOn,named,0,Haliaeetus albicilla,Fulica atra,passage,6,4,remove,,Fulica atra,correct,0.9936,0.006,0.9936
+preysOn|named|Makaira nigricans|Gempylus serpens,preysOn,named,2,Makaira nigricans,Gempylus serpens,passage,6,4,remove,,Not enough information to tell,abstain,0.9985,0.9985,0.0
+preysOn|named|Solaster dawsoni|Pycnopodia helianthoides,preysOn,named,0,Solaster dawsoni,Pycnopodia helianthoides,passage,6,0,remove,,Not enough information to tell,abstain,0.9855,0.9855,0.0057
+preysOn|named|Ardea herodias|Amphiuma means,preysOn,named,2,Ardea herodias,Amphiuma means,passage,6,1,remove,,Not enough information to tell,abstain,0.9948,0.9948,0.0005
+preysOn|named|Haliaeetus leucocephalus|Fulica americana,preysOn,named,0,Haliaeetus leucocephalus,Fulica americana,passage,6,4,remove,,Gallinula galeata,wrong,0.9033,0.0848,0.0016
+preysOn|named|Orcinus orca|Oncorhynchus gorbuscha,preysOn,named,2,Orcinus orca,Oncorhynchus gorbuscha,passage,6,4,remove,,Not enough information to tell,abstain,0.8148,0.8148,0.0148
+preysOn|named|Kobus ellipsiprymnus|Cynodon dactylon,preysOn,named,0,Kobus ellipsiprymnus,Cynodon dactylon,passage,6,4,remove,,Not enough information to tell,abstain,0.9992,0.9992,0.0
+preysOn|named|Synodus foetens|Anchoa mitchilli,preysOn,named,0,Synodus foetens,Anchoa mitchilli,passage,6,4,remove,,Not enough information to tell,abstain,0.9999,0.9999,0.0
+preysOn|named|Orcinus orca|Eumetopias jubatus,preysOn,named,2,Orcinus orca,Eumetopias jubatus,passage,6,4,remove,,Not enough information to tell,abstain,0.8207,0.8207,0.0034
+preysOn|named|Asio otus|Carduelis carduelis,preysOn,named,0,Asio otus,Carduelis carduelis,passage,6,4,remove,,Not enough information to tell,abstain,0.7656,0.7656,0.0049
+preysOn|named|Carcharodon carcharias|Zalophus californianus,preysOn,named,2,Carcharodon carcharias,Zalophus californianus,passage,6,4,remove,,Zalophus californianus,correct,0.8506,0.0377,0.8506
+preysOn|named|Lynx lynx|Capreolus capreolus,preysOn,named,2,Lynx lynx,Capreolus capreolus,passage,6,4,remove,,Cervus unicolor,wrong,0.6566,0.1617,0.0504
+preysOn|named|Limax cinereoniger|Arion ater,preysOn,named,2,Limax cinereoniger,Arion ater,passage,6,4,remove,,Not enough information to tell,abstain,0.9977,0.9977,0.0009
+preysOn|named|Alopias vulpinus|Doryteuthis opalescens,preysOn,named,2,Alopias vulpinus,Doryteuthis opalescens,passage,6,4,remove,,Alloteuthis media,wrong,0.9205,0.0562,0.0151
+preysOn|named|Scomberomorus cavalla|Scomberomorus regalis,preysOn,named,0,Scomberomorus cavalla,Scomberomorus regalis,passage,6,4,remove,,Not enough information to tell,abstain,0.9984,0.9984,0.0
+preysOn|named|Lynx lynx|Felis catus,preysOn,named,2,Lynx lynx,Felis catus,passage,6,4,remove,,Not enough information to tell,abstain,0.9885,0.9885,0.0018
+preysOn|named|Congriscus megastomus|Diaphus coeruleus,preysOn,named,0,Congriscus megastomus,Diaphus coeruleus,passage,6,4,remove,,Not enough information to tell,abstain,0.9992,0.9992,0.0005
+preysOn|named|Arilus cristatus|Popillia japonica,preysOn,named,2,Arilus cristatus,Popillia japonica,passage,6,4,remove,,Not enough information to tell,abstain,0.9977,0.9977,0.0001
+preysOn|named|Vipera berus|Anguis fragilis,preysOn,named,2,Vipera berus,Anguis fragilis,passage,6,4,remove,,Not enough information to tell,abstain,0.5009,0.5009,0.0182
+preysOn|named|Sterna forsteri|Cymatogaster aggregata,preysOn,named,2,Sterna forsteri,Cymatogaster aggregata,passage,6,4,remove,,Embiotoca lateralis,wrong,0.9777,0.0187,0.0029
+preysOn|named|Loxorhynchus grandis|Pugettia producta,preysOn,named,0,Loxorhynchus grandis,Pugettia producta,passage,6,4,remove,,Not enough information to tell,abstain,0.9991,0.9991,0.0006
+preysOn|named|Strix varia|Blarina brevicauda,preysOn,named,2,Strix varia,Blarina brevicauda,passage,6,4,remove,,Sorex caecutiens,wrong,0.5711,0.2154,0.1891
+preysOn|named|Ninox strenua|Alectura lathami,preysOn,named,0,Ninox strenua,Alectura lathami,passage,6,1,remove,,Alectura lathami,correct,0.9838,0.0084,0.9838
+preysOn|named|Squatina dumeril|Doryteuthis pealeii,preysOn,named,0,Squatina dumeril,Doryteuthis pealeii,passage,6,4,remove,,Lolliguncula brevis,wrong,0.7726,0.2131,0.0068
+preysOn|named|Norrisia norrisi|Laminaria farlowii,preysOn,named,0,Norrisia norrisi,Laminaria farlowii,passage,6,4,remove,,Not enough information to tell,abstain,0.9434,0.9434,0.0459
+preysOn|named|Kobus ellipsiprymnus|Heteropogon contortus,preysOn,named,0,Kobus ellipsiprymnus,Heteropogon contortus,passage,6,4,remove,,Not enough information to tell,abstain,1.0,1.0,0.0
+preysOn|named|Syncerus caffer|Panicum maximum,preysOn,named,2,Syncerus caffer,Panicum maximum,passage,6,4,remove,,Not enough information to tell,abstain,0.9978,0.9978,0.0001
+preysOn|named|Thamnophis sirtalis|Lithobates catesbeianus,preysOn,named,2,Thamnophis sirtalis,Lithobates catesbeianus,passage,6,4,remove,,Not enough information to tell,abstain,0.992,0.992,0.0047
+preysOn|named|Carcharodon carcharias|Delphinus delphis,preysOn,named,2,Carcharodon carcharias,Delphinus delphis,passage,6,4,remove,,Not enough information to tell,abstain,0.6341,0.6341,0.0012
+preysOn|named|Merluccius merluccius|Pasiphaea sivado,preysOn,named,0,Merluccius merluccius,Pasiphaea sivado,passage,6,4,remove,,Not enough information to tell,abstain,0.9602,0.9602,0.0262
+preysOn|named|Sander lucioperca|Perca fluviatilis,preysOn,named,0,Sander lucioperca,Perca fluviatilis,passage,6,4,remove,,Not enough information to tell,abstain,0.992,0.992,0.0005
+preysOn|named|Mesoplodon densirostris|Taonius pavo,preysOn,named,0,Mesoplodon densirostris,Taonius pavo,passage,6,4,remove,,Not enough information to tell,abstain,0.9564,0.9564,0.0069
+preysOn|named|Epinephelus guttatus|Thalassoma bifasciatum,preysOn,named,0,Epinephelus guttatus,Thalassoma bifasciatum,passage,6,4,remove,,Not enough information to tell,abstain,0.925,0.925,0.0011
+preysOn|named|Pseudotropheus crabro|Bagrus meridionalis,preysOn,named,0,Pseudotropheus crabro,Bagrus meridionalis,passage,6,4,remove,,Not enough information to tell,abstain,0.9979,0.9979,0.0005
+preysOn|named|Connochaetes taurinus|Themeda triandra,preysOn,named,0,Connochaetes taurinus,Themeda triandra,passage,6,4,remove,,Not enough information to tell,abstain,0.9993,0.9993,0.0
+preysOn|named|Cassis cornuta|Acanthaster planci,preysOn,named,2,Cassis cornuta,Acanthaster planci,passage,6,0,remove,,Not enough information to tell,abstain,0.998,0.998,0.0011

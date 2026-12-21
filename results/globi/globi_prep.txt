@@ -1,0 +1,11 @@
+  2M rows, 95,004 edges kept, 23s
+  4M rows, 316,696 edges kept, 52s
+  6M rows, 407,304 edges kept, 74s
+
+read 7,822,670 rows; 3,210,597 in the chosen relations
+wrote <repo>/globi/work/globi_edges.csv: 457,386 species-to-species edges
+  eats             235,960 edges   25,637 sources
+  parasiteOf       117,894 edges   31,432 sources
+  pollinates        15,854 edges    2,818 sources
+  preysOn           87,678 edges    5,138 sources
+wrote <repo>/globi/work/globi_child_parent.csv: 77,852 child-parent rows; 8,370 genera with two or more species

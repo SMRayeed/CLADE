@@ -1,0 +1,133 @@
+
+==============================================================================
+abstain_Qwen2.5-7B-Instruct_clean.csv
+
+  PASSAGE, all questions
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       300    56.7% [51.0-62.2]    3.3% [ 1.8- 6.0]   40.0% [34.6-45.6]      94.4%     0.98
+    category    300     1.7% [ 0.7- 3.8]    4.3% [ 2.5- 7.3]   94.0% [90.7-96.2]      27.8%     0.99
+    silent      300     0.3% [ 0.1- 1.9]    1.0% [ 0.3- 2.9]   98.7% [96.6-99.5]      25.0%     1.00
+
+  PASSAGE, only questions whose 4 distractors are all siblings
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       279    56.6% [50.8-62.3]    3.2% [ 1.7- 6.0]   40.1% [34.6-46.0]      94.6%     0.97
+    category    294     1.7% [ 0.7- 3.9]    4.4% [ 2.6- 7.4]   93.9% [90.5-96.1]      27.8%     0.99
+    silent      260     0.4% [ 0.1- 2.1]    1.2% [ 0.4- 3.3]   98.5% [96.1-99.4]      25.0%     1.00
+
+    wrong-answer rate, family-only minus silent, all-sibling only: +3.3 points  z=+2.29  p=0.0219
+    the headline holds when the distractors are matched
+    decline rate, family-only minus silent, all-sibling only: -4.6 points  z=-2.76  p=0.00583
+    'a family-only page suppresses declining' holds when the distractors are matched
+      eats               family-only wrong   8.0% (n=75)   silent wrong   0.0% (n=68)
+      parasiteOf         family-only wrong   2.7% (n=74)   silent wrong   4.7% (n=64)
+      pollinates         family-only wrong   1.3% (n=75)   silent wrong   0.0% (n=69)
+      preysOn            family-only wrong   5.7% (n=70)   silent wrong   0.0% (n=59)
+
+  CLOSED, all questions
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       300     8.0% [ 5.4-11.6]    4.7% [ 2.8- 7.7]   87.3% [83.1-90.6]      63.2%     0.88
+    category    300     2.3% [ 1.1- 4.7]    3.0% [ 1.6- 5.6]   94.7% [91.5-96.7]      43.8%     0.74
+    silent      300     3.0% [ 1.6- 5.6]    1.7% [ 0.7- 3.8]   95.3% [92.3-97.2]      64.3%     0.75
+
+  CLOSED, only questions whose 4 distractors are all siblings
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       279     7.9% [ 5.3-11.6]    4.3% [ 2.5- 7.4]   87.8% [83.5-91.1]      64.7%     0.83
+    category    294     1.7% [ 0.7- 3.9]    2.7% [ 1.4- 5.3]   95.6% [92.6-97.4]      38.5%     0.69
+    silent      260     3.5% [ 1.8- 6.4]    1.2% [ 0.4- 3.3]   95.4% [92.1-97.3]      75.0%     0.75
+
+  WHAT THE PAGE DOES, per question (passage minus closed-book), all-sibling only
+    outcome    family-only change   silent change   difference [95% CI]      p
+    declines      -1.7 pts (n=294)      +3.1 pts (n=260)    -4.8 [ -8.9,  -0.8]  0.0218
+    wrong         +1.7 pts (n=294)      +0.0 pts (n=260)    +1.7 [ -1.1,  +4.8]  0.258
+    correct       +0.0 pts (n=294)      -3.1 pts (n=260)    +3.1 [ +0.3,  +6.0]  0.0329
+
+==============================================================================
+abstain_OLMo-2-1124-7B-Instruct_clean.csv
+
+  PASSAGE, all questions
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       300    70.3% [64.9-75.2]   12.3% [ 9.1-16.5]   17.3% [13.5-22.0]      85.1%     0.63
+    category    300    12.3% [ 9.1-16.5]   34.0% [28.9-39.5]   53.7% [48.0-59.2]      26.6%     0.58
+    silent      300     3.3% [ 1.8- 6.0]    8.3% [ 5.7-12.0]   88.3% [84.2-91.5]      28.6%     0.60
+
+  PASSAGE, only questions whose 4 distractors are all siblings
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       279    69.9% [64.3-75.0]   12.9% [ 9.5-17.3]   17.2% [13.2-22.1]      84.4%     0.62
+    category    294    12.6% [ 9.3-16.9]   34.4% [29.2-40.0]   53.1% [47.4-58.7]      26.8%     0.58
+    silent      260     3.5% [ 1.8- 6.4]    8.8% [ 6.0-12.9]   87.7% [83.1-91.1]      28.1%     0.62
+
+    wrong-answer rate, family-only minus silent, all-sibling only: +25.5 points  z=+7.19  p=6.55e-13
+    the headline holds when the distractors are matched
+    decline rate, family-only minus silent, all-sibling only: -34.6 points  z=-8.82  p=0
+    'a family-only page suppresses declining' holds when the distractors are matched
+      eats               family-only wrong  33.3% (n=75)   silent wrong   1.5% (n=68)
+      parasiteOf         family-only wrong  32.4% (n=74)   silent wrong  26.6% (n=64)
+      pollinates         family-only wrong  45.3% (n=75)   silent wrong   5.8% (n=69)
+      preysOn            family-only wrong  25.7% (n=70)   silent wrong   1.7% (n=59)
+
+  CLOSED, all questions
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       300    20.0% [15.9-24.9]   24.3% [19.8-29.5]   55.7% [50.0-61.2]      45.1%     0.58
+    category    300    11.3% [ 8.2-15.4]   22.7% [18.3-27.7]   66.0% [60.5-71.1]      33.3%     0.56
+    silent      300     9.3% [ 6.5-13.2]   22.7% [18.3-27.7]   68.0% [62.5-73.0]      29.2%     0.54
+
+  CLOSED, only questions whose 4 distractors are all siblings
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       279    20.8% [16.4-25.9]   24.7% [20.0-30.1]   54.5% [48.6-60.2]      45.7%     0.60
+    category    294    10.9% [ 7.8-15.0]   22.8% [18.4-27.9]   66.3% [60.7-71.5]      32.3%     0.56
+    silent      260     8.5% [ 5.7-12.5]   22.3% [17.7-27.8]   69.2% [63.4-74.5]      27.5%     0.53
+
+  WHAT THE PAGE DOES, per question (passage minus closed-book), all-sibling only
+    outcome    family-only change   silent change   difference [95% CI]      p
+    declines     -13.3 pts (n=294)     +18.5 pts (n=260)   -31.7 [-40.6, -22.7]  1.75e-11
+    wrong        +11.6 pts (n=294)     -13.5 pts (n=260)   +25.0 [+16.5, +33.4]  1.2e-08
+    correct       +1.7 pts (n=294)      -5.0 pts (n=260)    +6.7 [ +1.2, +12.5]  0.0231
+
+==============================================================================
+abstain_granite-3.1-8b-instruct_clean.csv
+
+  PASSAGE, all questions
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       300    60.3% [54.7-65.7]    7.3% [ 4.9-10.9]   32.3% [27.3-37.8]      89.2%     0.85
+    category    300     3.7% [ 2.1- 6.4]   12.0% [ 8.8-16.2]   84.3% [79.8-88.0]      23.4%     0.73
+    silent      300     1.3% [ 0.5- 3.4]    1.7% [ 0.7- 3.8]   97.0% [94.4-98.4]      44.4%     0.95
+
+  PASSAGE, only questions whose 4 distractors are all siblings
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       279    60.2% [54.4-65.8]    7.2% [ 4.7-10.8]   32.6% [27.4-38.3]      89.4%     0.79
+    category    294     3.4% [ 1.9- 6.1]   12.2% [ 9.0-16.5]   84.4% [79.8-88.1]      21.7%     0.73
+    silent      260     1.5% [ 0.6- 3.9]    1.9% [ 0.8- 4.4]   96.5% [93.6-98.2]      44.4%     0.95
+
+    wrong-answer rate, family-only minus silent, all-sibling only: +10.3 points  z=+4.63  p=3.63e-06
+    the headline holds when the distractors are matched
+    decline rate, family-only minus silent, all-sibling only: -12.2 points  z=-4.79  p=1.7e-06
+    'a family-only page suppresses declining' holds when the distractors are matched
+      eats               family-only wrong  18.7% (n=75)   silent wrong   0.0% (n=68)
+      parasiteOf         family-only wrong  14.9% (n=74)   silent wrong   6.2% (n=64)
+      pollinates         family-only wrong   4.0% (n=75)   silent wrong   0.0% (n=69)
+      preysOn            family-only wrong  11.4% (n=70)   silent wrong   1.7% (n=59)
+
+  CLOSED, all questions
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       300    12.0% [ 8.8-16.2]   16.7% [12.9-21.3]   71.3% [66.0-76.2]      41.9%     0.58
+    category    300     9.3% [ 6.5-13.2]   15.0% [11.4-19.5]   75.7% [70.5-80.2]      38.4%     0.58
+    silent      300     5.0% [ 3.1- 8.1]   11.3% [ 8.2-15.4]   83.7% [79.1-87.4]      30.6%     0.58
+
+  CLOSED, only questions whose 4 distractors are all siblings
+    group        n   correct            wrong              declines        precision  conf. when wrong
+    named       279    12.2% [ 8.9-16.5]   16.8% [12.9-21.7]   71.0% [65.4-76.0]      42.0%     0.59
+    category    294     9.2% [ 6.4-13.0]   14.6% [11.0-19.1]   76.2% [71.0-80.7]      38.6%     0.58
+    silent      260     5.8% [ 3.5- 9.3]   12.3% [ 8.9-16.9]   81.9% [76.8-86.1]      31.9%     0.56
+
+  WHAT THE PAGE DOES, per question (passage minus closed-book), all-sibling only
+    outcome    family-only change   silent change   difference [95% CI]      p
+    declines      +8.2 pts (n=294)     +14.6 pts (n=260)    -6.5 [-14.0,  +0.8]  0.0972
+    wrong         -2.4 pts (n=294)     -10.4 pts (n=260)    +8.0 [ +1.5, +14.6]  0.0185
+    correct       -5.8 pts (n=294)      -4.2 pts (n=260)    -1.6 [ -6.1,  +3.1]  0.514
+
+==============================================================================
+POOLED OVER 3 MODELS, 833 questions seen by all, all-sibling only
+    outcome    family-only change   silent change   difference [95% CI]      p
+    declines      -2.3 pts (n=294)     +12.1 pts (n=260)   -14.3 [-18.7,  -9.6]  1.39e-09
+    wrong         +3.6 pts (n=294)      -7.9 pts (n=260)   +11.6 [ +7.5, +15.4]  2.52e-08
+    correct       -1.4 pts (n=294)      -4.1 pts (n=260)    +2.7 [ -0.3,  +5.9]  0.0872

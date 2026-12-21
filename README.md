@@ -2,7 +2,8 @@
 
 ## 🌳 CLADE: Category-Level Answering from Deficient Evidence in Retrieval-Augmented Language Models
 
-[![Venue](https://img.shields.io/badge/AAAI%202027-Workshop-7B5BD6)](https://aaai.org/conference/aaai/aaai-27/)
+[![Venue](https://img.shields.io/badge/NeSy--FM%20%40%20AAAI%202027-Poster-7B5BD6)](https://llm-symbol.github.io/NeSy-FM-AAAI2027/)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.14355-B31B1B)](https://arxiv.org/abs/2611.14355)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1AA874)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.9%2B-2E7BE0)](#-run-it)
 [![Domains](https://img.shields.io/badge/domains-PrimeKG%20%C2%B7%20GloBI-F07537)](DATA.md)
@@ -277,9 +278,9 @@ On GloBI, precision on family-only pages is 22–28%. Chance is 20%. So these an
 
 | Step | Result |
 |---|---|
-| 📁 Given the family, the list holds the answer | **98.5%** (median 14 candidates) |
+| 📁 Given the family (oracle), the list holds the answer | **98.5%** (median 14 candidates); near 100% by construction |
 | 🔎 The agent finds the right family from the page alone | only **19.8%** |
-| 🏆 Best way to choose inside the family | popularity 46.8% · evidence then model 41.7% · model alone 35.9% · PubMed 35.9% · page in prompt 32.7% |
+| 🏆 Best way to choose inside the family | popularity 46.8% · evidence then model 41.7% · model alone 35.9% · PubMed 35.9% · page in prompt 32.4% |
 | 🔁 End to end recovery | 10.0% (Wikipedia) · 1.5% (Wikipedia + PubMed) |
 
 **What it means:** the list is almost always right. The hard parts are finding the family and choosing within it.
@@ -467,4 +468,15 @@ All settings live in [`config.sh`](config.sh) and [`config_globi.sh`](config_glo
 | 🧪 `tests/`, `tools/` | Fake-data tests and the result checker |
 | 🖼️ `docs/figures/` | Figures for this page |
 
----
+## 📝 Citation
+
+```bibtex
+@misc{rayeed2026clade,
+  title         = {{CLADE}: Category-Level Answering from Deficient Evidence in Retrieval-Augmented Language Models},
+  author        = {Rayeed, S M and Stewart, Charles V. and Ma, Yao},
+  year          = {2026},
+  eprint        = {2611.14355},
+  archivePrefix = {arXiv},
+  note          = {Poster at the NeSy-FM Workshop, AAAI 2027}
+}
+```

@@ -1,0 +1,29 @@
+  ancestors from globi_child_parent.csv: child=child parent=parent -> 77,852 rows, 77,852 children
+  eats: fetching up to 24,000 source articles
+
+  eats: 8,000 measurable edges
+  preysOn: fetching up to 24,000 source articles
+
+  preysOn: 8,000 measurable edges
+  parasiteOf: fetching up to 24,000 source articles
+
+  parasiteOf: 2,389 measurable edges
+  pollinates: fetching up to 15,854 source articles
+
+  pollinates: 5,305 measurable edges
+
+building the co-occurrence index: 14,567 entities over 5,425 articles
+
+  index built in 15s
+
+wrote globi_tiers.csv: 23,694 edges
+wrote globi_prompts.jsonl: 71,082 prompts
+
+tier distribution (0 exact, 1 synonym, 2 common name, 3 ancestor, 4 none):
+  tier 0:    668    2.8%
+  tier 1:      0    0.0%
+  tier 2:    247    1.0%
+  tier 3:  1,679    7.1%
+  tier 4: 21,100   89.1%
+
+network: 1,613 requests, 0 throttle events, 0 unrecoverable

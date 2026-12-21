@@ -1,4 +1,4 @@
-# NeusymBridge results summary
+# CLADE results summary
 
 Recomputed from the per-edge CSV files in `work/`. Detailed logs are in `results/`.
 

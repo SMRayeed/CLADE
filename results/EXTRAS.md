@@ -1,4 +1,4 @@
-# NeusymBridge additional analyses
+# CLADE additional analyses
 
 ## 1. Confidence of answers with the page
 

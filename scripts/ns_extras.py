@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Additional NeusymBridge analyses on the abstention questions.
+"""Additional CLADE analyses on the abstention questions.
 
 All three use the questions whose four distractors all come from the
 answer's MONDO neighborhood (n_sibling == 4), the set behind the paper's
@@ -339,7 +339,7 @@ def main():
 
     base = [f for f in a.abstain if os.path.exists(f)]
     inst = [f for f in a.instruct if os.path.exists(f)]
-    md, js = ["# NeusymBridge additional analyses", ""], {}
+    md, js = ["# CLADE additional analyses", ""], {}
     if base:
         js["confidence"], l1 = confidence(base)
         js["family_size"], l2 = family_size(base, set(a.pool), a.recover)

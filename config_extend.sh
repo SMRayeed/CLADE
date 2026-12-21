@@ -4,7 +4,7 @@
 # to skip it (e.g. INSTRUCT_MODELS="" bash run_all.sh --only models).
 
 # ---------------------------------------------------------------- extensions
-# Added for the 7-page version. `bash run_all.sh --only extend` downloads the
+# Added. `bash run_all.sh --only extend` downloads the
 # new models; `--only models` then submits only the jobs not yet done.
 
 # A larger model on the abstention questions (reported per model, not pooled).

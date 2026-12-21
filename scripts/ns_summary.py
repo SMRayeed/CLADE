@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collect the NeusymBridge headline numbers that come straight from CSVs.
+"""Collect the CLADE headline numbers that come straight from CSVs.
 
 The abstention and recovery results are paired and bootstrapped in
 abstain_report.py and candidate_check.py; their logs are listed at the end.
@@ -37,7 +37,7 @@ def main():
     ap.add_argument("--out", default="SUMMARY.md")
     a = ap.parse_args()
     W = lambda f: os.path.join(a.work, f)          # noqa: E731
-    L = ["# NeusymBridge results summary", "",
+    L = ["# CLADE results summary", "",
          "Recomputed from the per-edge CSV files in `work/`. "
          "Detailed logs are in `results/`.", ""]
 
